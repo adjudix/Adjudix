@@ -210,6 +210,7 @@ export const COLLECTIONS: CollectionDef[] = [
       { key: "slug", label: "Slug", type: "text", half: true, required: true },
       { key: "title", label: "Title", type: "text", required: true },
       { key: "useWhen", label: "When to use it", type: "textarea", rows: 2 },
+      { key: "recommended", label: "Most recommended clause", type: "boolean" },
       {
         key: "variants",
         label: "Variants",
@@ -231,6 +232,7 @@ export const COLLECTIONS: CollectionDef[] = [
               { key: "text", label: "Text", type: "textarea", rows: 4 },
             ],
           },
+          { key: "closing", label: "Closing lines (e.g. signatures)", type: "textarea", rows: 3 },
         ],
       },
     ],
@@ -292,6 +294,23 @@ export const COLLECTIONS: CollectionDef[] = [
       { key: "emergencyUplift", label: "Emergency arbitration uplift", type: "number", step: 0.01, half: true, help: "On the whole regular fee. 0.15 = 15% more." },
       { key: "gstRate", label: "GST rate", type: "number", step: 0.01, half: true, help: "0.18 = 18%." },
       {
+        key: "internationalMultiplier",
+        label: "International fee multiple",
+        type: "number",
+        step: 0.01,
+        half: true,
+        help: "International disputes cost this multiple of the Indian fee. 1.25 = 25% more. Not shown on the site.",
+      },
+      {
+        key: "exchangeRates",
+        label: "Exchange rates (₹ per unit)",
+        type: "object",
+        fields: [
+          { key: "GBP", label: "Pound sterling (£)", type: "number", step: 0.01, half: true },
+          { key: "USD", label: "US dollar ($)", type: "number", step: 0.01, half: true },
+        ],
+      },
+      {
         key: "paymentSchedule",
         label: "Payment schedule",
         type: "list",
@@ -315,6 +334,8 @@ export const COLLECTIONS: CollectionDef[] = [
       fastTrackUplift: FEES.FAST_TRACK_UPLIFT,
       emergencyUplift: FEES.EMERGENCY_UPLIFT,
       gstRate: FEES.GST_RATE,
+      internationalMultiplier: FEES.INTERNATIONAL_MULTIPLIER,
+      exchangeRates: FEES.EXCHANGE_RATES,
       paymentSchedule: FEES.PAYMENT_SCHEDULE,
       terms: FEES.TERMS,
     }),

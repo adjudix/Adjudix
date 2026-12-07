@@ -55,7 +55,7 @@ export const TRAINING_TRACKS: TrainingTrack[] = [
   {
     slug: "hybrid",
     title: "Hybrid ADR Track",
-    description: "Running Med-Arb and other hybrid processes from mediation through to a binding award.",
+    description: "Running Arb-Med-Arb, Med-Arb, and other hybrid processes from mediation through to a binding award.",
     href: "/training/courses/hybrid",
     price: 19_999,
     mrp: 29_999,

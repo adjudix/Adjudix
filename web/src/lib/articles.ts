@@ -149,10 +149,10 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "hybrid-adr-med-arb",
-    title: "The Hybrid ADR Process (Med-Arb): Settlement First, Certainty Always",
+    title: "Hybrid ADR (Arb-Med-Arb and Med-Arb): Settlement First, Certainty Always",
     category: "Hybrid ADR",
     summary:
-      "How Med-Arb combines the flexibility of mediation with the finality of arbitration — and why it is the Adjudix flagship service.",
+      "How Arb-Med-Arb and Med-Arb combine the flexibility of mediation with the finality of arbitration — and why Arb-Med-Arb is our most recommended procedure.",
     sections: [
       {
         paragraphs: [
@@ -160,7 +160,7 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
-        heading: "How Med-Arb works at Adjudix",
+        heading: "How a hybrid case works at Adjudix",
         paragraphs: [],
         points: [
           "Agreement — the parties opt into the hybrid procedure in their contract or after the dispute arises.",
@@ -173,12 +173,12 @@ export const ARTICLES: Article[] = [
       {
         heading: "The confidentiality question",
         paragraphs: [
-          "The hard part of any hybrid process is what happens to information shared in mediation. A party that speaks candidly to a mediator in private session should know in advance whether that same person may later decide the case. The Adjudix Code answers this by offering Med-Arb in two kinds, chosen in the clause or at the start of the case.",
+          "The hard part of any hybrid process is what happens to information shared in mediation. A party that speaks candidly to a mediator in private session should know in advance whether that same person may later decide the case. The Adjudix Code, as amended, answers this with two distinct hybrid procedures, chosen in the clause or at the start of the case.",
         ],
         points: [
-          "Same-Neutral Med-Arb (Option A) — the mediator continues as arbitrator if mediation fails, already knowing the negotiations that took place. It is quicker and cheaper, because no one has to learn the case afresh, and the parties waive any objection based on what the neutral learnt in mediation.",
-          "Separate-Neutral Med-Arb (Option B) — a different neutral conducts the arbitration, and nothing said in mediation goes to the arbitrator. It suits parties who want to speak with complete freedom in mediation.",
-          "A silent clause — where the agreement does not say which kind applies, the Code deems it Same-Neutral Med-Arb. Parties who want separate neutrals should say so in their clause.",
+          "Hybrid Arb-Med-Arb (our most recommended) — the proceedings begin as an arbitration before a Neutral Tribunal, are stayed while the same Neutral Tribunal mediates, and resume before it for a final award if mediation fails. It is quicker and cheaper, because no one has to learn the case afresh; private sessions need everyone's consent, and anything material learnt in them is disclosed before the arbitration resumes.",
+          "Hybrid Med-Arb — mediation first, and if it fails, a different neutral conducts the arbitration; the mediator never arbitrates, and nothing said in mediation goes to the arbitrator. It suits parties who want to speak with complete freedom in mediation.",
+          "A silent clause — where a Med-Arb clause does not say whether the mediator may arbitrate, the arbitrator is a different neutral. A clause that asks for the same neutral to mediate and then arbitrate is conducted as Arb-Med-Arb.",
         ],
       },
       {
@@ -240,11 +240,11 @@ export const ARTICLES: Article[] = [
           { title: "Notice to the other side", detail: "The Secretariat notifies the respondent, who files a response and any counter-claim." },
           { title: "Appointment of the neutral", detail: "A mediator, conciliator, or arbitrator is appointed from the Professional Panel — by the parties, by preference ranking, or by draw of lots — after written disclosure of independence." },
           {
-            title: "Mediation phase (Med-Arb and mediation)",
+            title: "Mediation phase (Arb-Med-Arb, Med-Arb and mediation)",
             detail: "Joint and private sessions within an agreed window to find terms both parties can accept.",
             branches: [
               { title: "Settled", detail: "Terms are recorded as a settlement agreement or a consent award, binding and enforceable." },
-              { title: "Not settled", detail: "In Med-Arb the case converts to arbitration, with the same neutral (Option A) or a separate one (Option B)." },
+              { title: "Not settled", detail: "In Arb-Med-Arb the same Neutral Tribunal resumes the arbitration; in Med-Arb a different neutral arbitrates." },
             ],
           },
           { title: "Arbitration", detail: "Pleadings, case management, evidence, and hearings — online, offline, or hybrid — under the Adjudix Code of ADR Procedure." },
@@ -441,7 +441,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Dispute resolved, and implemented",
         paragraphs: [
-          "That is the promise behind the Adjudix tagline: Dispute Resolved & Implemented under one Roof. Resolution and implementation are designed together, from the first consultation to the final recovery.",
+          "That is the promise behind the Adjudix tagline: Dispute Resolved & Implemented at your Doorstep. Resolution and implementation are designed together, from the first consultation to the final recovery.",
         ],
       },
     ],
@@ -707,13 +707,13 @@ export const ARTICLES: Article[] = [
       {
         heading: "Resolution and implementation, under one roof",
         paragraphs: [
-          "Most institutions end their role with the award. Adjudix does not. Our model treats the dispute as resolved only when the outcome has been implemented — the award paid, the settlement performed, the order complied with — in India or anywhere in the world. That is what “Dispute Resolved & Implemented under one Roof” means.",
+          "Most institutions end their role with the award. Adjudix does not. Our model treats the dispute as resolved only when the outcome has been implemented — the award paid, the settlement performed, the order complied with — in India or anywhere in the world. That is what “Dispute Resolved & Implemented at your Doorstep” means.",
         ],
       },
       {
         heading: "Every mechanism, matched to the dispute",
         paragraphs: [
-          "Adjudix administers arbitration, mediation, conciliation, Lok Adalat-style settlement sittings, emergency arbitration, corporate ADR, and — as our flagship — the hybrid Med-Arb model, which attempts settlement first and assures a binding outcome either way. Proceedings run online, offline, or both.",
+          "Adjudix administers arbitration, mediation, conciliation, Lok Adalat-style settlement sittings, emergency arbitration, corporate ADR, and — as our flagship — the hybrid Arb-Med-Arb and Med-Arb models, which attempt settlement first and assures a binding outcome either way. Proceedings run online, offline, or both.",
         ],
       },
       {

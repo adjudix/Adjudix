@@ -31,7 +31,7 @@ function OurStoryPage() {
         <h2 className="mt-12 font-heading text-2xl font-semibold text-text">Mission</h2>
         <p className="mt-4 font-body text-text-muted">
           Adjudix administers arbitration, mediation, conciliation, Lok Adalat, emergency
-          arbitration, hybrid Med-Arb, and corporate ADR, online and offline, under the Adjudix
+          arbitration, hybrid Arb-Med-Arb and Med-Arb, and corporate ADR, online and offline, under the Adjudix
           Code of ADR Procedure; secures the implementation of orders and awards globally; trains the next generation of arbitrators,
           conciliators, and mediators through a structured Training Institute; and maintains a
           professional membership register that means something because it is earned, not

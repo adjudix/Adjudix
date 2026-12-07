@@ -46,7 +46,7 @@ async function DirectoryPage() {
             <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {members.map((member) => (
                 <li key={member.name}>
-                  <MemberCard member={member} code={codes.get(member)} role={member.panel ? `${tier.label} · Panel Arbitrator` : undefined} />
+                  <MemberCard member={member} code={codes.get(member)} />
                 </li>
               ))}
             </ul>

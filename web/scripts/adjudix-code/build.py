@@ -75,11 +75,14 @@ def build_edition(ed):
                 body = pick(sec["body"], ed) if sec["body"] != "DEFINITIONS" else "DEFINITIONS"
                 if body is None:
                     continue
-                if inserted:
+                # A section inserted on its own (Section 34A) does the same
+                # within an ordinary chapter.
+                if inserted or sec.get("inserted"):
                     number = f"{s_no}{chr(65 + letter)}"
                     letter += 1
                 else:
                     s_no += 1
+                    letter = 0
                     number = str(s_no)
                 if "key" in sec:
                     refs[sec["key"]] = number

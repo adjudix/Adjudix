@@ -20,7 +20,7 @@ NEW = {2026}  # Hybrid, Emergency, Adjudix Lok Adalat, global implementation
 EDITION_NOTES = {
     2018: "First edition. Governs arbitration, mediation, conciliation, and corporate ADR administered by Adjudix, conducted in person.",
     2021: "Second edition. Introduces Online Dispute Resolution: the Adjudix E-Portal, electronic filing and service, and virtual hearings.",
-    2026: "Third edition. Covers every mechanism — adds Emergency Arbitration, the Hybrid Med-Arb Protocol, Adjudix Lok Adalat, and global implementation of awards and settlements.",
+    2026: "Third edition. Covers every mechanism — adds Emergency Arbitration, the Hybrid Med-Arb and Arb-Med-Arb Protocols, Adjudix Lok Adalat, and global implementation of awards and settlements. As amended for hybrid processes, separating Arb-Med-Arb (same neutral) from Med-Arb (separate neutrals).",
 }
 
 # ---------------------------------------------------------------- Preamble
@@ -94,6 +94,7 @@ DEFINITIONS = [
     ("Adjudix E-Portal", "means the online platform of the Institute through which proceedings are filed, notices served, records maintained, and virtual hearings conducted.", ODR),
     ("Adjudix Lok Adalat", "means the confidential settlement sitting described in Chapter {chap:lok_adalat}.", NEW),
     ("Act", "means the Arbitration and Conciliation Act, 1996, as amended from time to time.", ALL),
+    ("Arb-Med-Arb", "means the hybrid procedure under Chapter {chap:arb_med_arb} in which arbitral proceedings are commenced before a Neutral Tribunal, stayed for mediation by that Neutral Tribunal and, where settlement is not reached, resumed before the same Neutral Tribunal for a final award.", NEW),
     ("award", {
         2018: "includes an interim award, a partial award, and an award on agreed terms.",
         2021: "includes an interim award, a partial award, and an award on agreed terms.",
@@ -103,12 +104,13 @@ DEFINITIONS = [
     ("electronic record", "has the meaning assigned to it in the Information Technology Act, 2000.", ALL),
     ("emergency arbitrator", "means an arbitrator appointed under Chapter {chap:emergency}.", NEW),
     ("hybrid hearing", "means a hearing in which some participants attend in person and others by video conference.", ODR),
-    ("Med-Arb", "means the hybrid procedure of mediation followed, where settlement is not reached, by arbitration, under Part {part:hybrid}.", NEW),
+    ("Med-Arb", "means the hybrid procedure under Chapter {chap:med_arb} in which mediation is followed, where settlement is not reached, by arbitration before a neutral other than the mediator.", NEW),
     ("neutral", {
         2018: "means an arbitrator, mediator, or conciliator appointed under this Code.",
         2021: "means an arbitrator, mediator, or conciliator appointed under this Code.",
         2026: "means an arbitrator, emergency arbitrator, mediator, or conciliator appointed under this Code.",
     }, ALL),
+    ("Neutral Tribunal", "means the sole neutral or, where the parties so agree, three neutrals, constituted under Chapter {chap:arb_med_arb} to act as the arbitral tribunal and to conduct mediation within the arbitral proceedings.", NEW),
     ("Panel", "means the Professional Panel of the Institute, comprising lawyers, chartered accountants and company secretaries, engineers, and other professionals approved by the Institute.", ALL),
     ("party", "means a party to the dispute, and includes its authorised representative where the context so permits.", ALL),
     ("Schedule of Fees", "means the schedule of fees and costs published by the Institute and in force on the date of commencement of the proceeding.", ALL),
@@ -154,7 +156,7 @@ PARTS = [
                             ],
                             2026: [
                                 "This Code applies where the parties have agreed, before or after a dispute has arisen, to refer the dispute to the Institute, or to resolve it under the rules of the Institute or under this Code.",
-                                "It governs arbitration, emergency arbitration, mediation, conciliation, the Adjudix Lok Adalat, Med-Arb, and corporate dispute resolution administered by the Institute, whether conducted in person, online, or partly in each, and the implementation of their outcomes.",
+                                "It governs arbitration, emergency arbitration, mediation, conciliation, the Adjudix Lok Adalat, Med-Arb, Arb-Med-Arb, and corporate dispute resolution administered by the Institute, whether conducted in person, online, or partly in each, and the implementation of their outcomes.",
                                 "This Code does not apply to disputes which, under the law applicable to them, are not capable of settlement by arbitration or other alternative dispute resolution.",
                             ],
                         },
@@ -253,6 +255,7 @@ PARTS = [
         "title": "Common Procedural Rules",
         "chapters": [
             {
+                "key": "commencement",
                 "title": "Commencement of Proceedings & Pleadings",
                 "sections": [
                     {
@@ -468,6 +471,7 @@ PARTS = [
         ],
     },
     {
+        "key": "arbitration",
         "title": "Arbitration Procedure",
         "chapters": [
             {
@@ -481,6 +485,7 @@ PARTS = [
                         ],
                     },
                     {
+                        "key": "appointment",
                         "title": "Appointment Procedure by Adjudix Institute",
                         "body": {
                             2018: [
@@ -497,7 +502,7 @@ PARTS = [
                             ],
                             2026: [
                                 "Where the tribunal is to consist of a sole arbitrator, the parties may jointly nominate the arbitrator within fifteen days of the registration of the proceeding, failing which the Secretariat shall appoint the arbitrator within a further fifteen days.",
-                                "Where the tribunal is to consist of three arbitrators, each party shall nominate one arbitrator, and the two arbitrators so nominated shall nominate the presiding arbitrator, each within fifteen days. Where a nomination is not made in time, the Secretariat shall make the appointment.",
+                                "Where the tribunal consists of three arbitrators, each party shall nominate one arbitrator, and the two arbitrators so nominated shall choose the presiding arbitrator within fifteen days of the later appointment, failing which the Secretariat shall appoint the presiding arbitrator from the Panel. This sub-section is subject to {ref:ea_continue}.",
                                 "No agreement shall confer on one party alone the right to appoint a sole arbitrator.",
                                 "Every appointment is subject to the arbitrator's written disclosure and confirmation under the following Section.",
                                 "Where a party is a frequent user of the Institute, the Secretariat shall disclose to the other parties, on request, the number of proceedings involving that party in which the proposed arbitrator has been appointed in the preceding three years, and shall rotate appointments in such proceedings so that no neutral becomes dependent on the repeat appointments of one party.",
@@ -581,6 +586,7 @@ PARTS = [
                         ],
                     },
                     {
+                        "key": "ea_orders",
                         "title": "Enforceability and Modification of Emergency Orders",
                         "body": [
                             "An order of an emergency arbitrator binds the parties from the date it is made. The parties undertake to comply with it without delay.",
@@ -589,9 +595,21 @@ PARTS = [
                             "The order does not bind the arbitral tribunal on any question decided in it. The tribunal, once constituted, may confirm, modify, or set aside the order, and shall decide any claim concerning compliance with it and the reallocation of its costs. The order ceases to bind the parties if a challenge to the emergency arbitrator is upheld, on the final award unless the tribunal decides otherwise, if the claim is withdrawn, or if the tribunal is not constituted within ninety days of the order.",
                         ],
                     },
+                    {
+                        "key": "ea_continue",
+                        "title": "Continuation of Emergency Arbitrator",
+                        "inserted": True,
+                        "eds": NEW,
+                        "body": [
+                            "Notwithstanding anything contrary in this Chapter, and unless the Institute directs otherwise in writing, the emergency arbitrator shall continue in the further proceedings as: (a) in arbitration, the sole arbitrator or, where the tribunal consists of three, the presiding arbitrator; (b) in Arb-Med-Arb, the Neutral Tribunal; and (c) in Med-Arb, the arbitrator in the arbitration phase, and shall not act as mediator.",
+                            "Sub-section (1) shall not apply where the parties, by express mutual written consent, have nominated a particular neutral, in which case the nominee shall conduct the further proceedings.",
+                            "Before continuing, the emergency arbitrator shall make a fresh disclosure under Section 12 of the Act.",
+                        ],
+                    },
                 ],
             },
             {
+                "key": "awards",
                 "title": "Arbitral Proceedings & Awards",
                 "sections": [
                     {
@@ -745,11 +763,23 @@ PARTS = [
                     },
                     {
                         "title": "Without-Prejudice Privilege and Confidentiality",
-                        "body": [
-                            "Every statement, proposal, admission, and document made or exchanged in mediation is made without prejudice and is confidential. The fact that a mediation is taking place is not confidential.",
-                            "Unless the law requires otherwise, no party shall rely in any other proceeding on any view or suggestion made by another party regarding settlement, any admission made in the mediation, any proposal made by the mediator, or the fact that a party indicated its willingness to accept a proposal.",
-                            "The mediator shall not act as an arbitrator, representative, or counsel of a party in any proceeding relating to the dispute, and shall not be presented as a witness, save as the law otherwise provides.",
-                        ],
+                        "body": {
+                            2018: [
+                                "Every statement, proposal, admission, and document made or exchanged in mediation is made without prejudice and is confidential. The fact that a mediation is taking place is not confidential.",
+                                "Unless the law requires otherwise, no party shall rely in any other proceeding on any view or suggestion made by another party regarding settlement, any admission made in the mediation, any proposal made by the mediator, or the fact that a party indicated its willingness to accept a proposal.",
+                                "The mediator shall not act as an arbitrator, representative, or counsel of a party in any proceeding relating to the dispute, and shall not be presented as a witness, save as the law otherwise provides.",
+                            ],
+                            2021: [
+                                "Every statement, proposal, admission, and document made or exchanged in mediation is made without prejudice and is confidential. The fact that a mediation is taking place is not confidential.",
+                                "Unless the law requires otherwise, no party shall rely in any other proceeding on any view or suggestion made by another party regarding settlement, any admission made in the mediation, any proposal made by the mediator, or the fact that a party indicated its willingness to accept a proposal.",
+                                "The mediator shall not act as an arbitrator, representative, or counsel of a party in any proceeding relating to the dispute, and shall not be presented as a witness, save as the law otherwise provides.",
+                            ],
+                            2026: [
+                                "Every statement, proposal, admission, and document made or exchanged in mediation is made without prejudice and is confidential. The fact that a mediation is taking place is not confidential.",
+                                "Unless the law requires otherwise, no party shall rely in any other proceeding on any view or suggestion made by another party regarding settlement, any admission made in the mediation, any proposal made by the mediator, or the fact that a party indicated its willingness to accept a proposal.",
+                                "The mediator shall not act as an arbitrator, representative, or counsel of a party in any proceeding relating to the dispute, and shall not be presented as a witness, save as the law otherwise provides. Nothing in this sub-section applies to a Neutral Tribunal acting under Chapter {chap:arb_med_arb}.",
+                            ],
+                        },
                     },
                 ],
             },
@@ -830,18 +860,20 @@ PARTS = [
     },
     {
         "key": "hybrid",
-        "title": "Hybrid Processes (Med-Arb)",
+        "title": "Hybrid Processes (Med-Arb and Arb-Med-Arb)",
         "eds": NEW,
         "chapters": [
             {
-                "title": "Mediation-Arbitration (Med-Arb) Protocol",
+                "key": "med_arb",
+                "title": "Mediation-Arbitration (Med-Arb) Protocol – Separate Neutrals",
                 "sections": [
                     {
                         "title": "Initiation of Med-Arb Hybrid Proceedings",
                         "body": [
                             "The Med-Arb Protocol applies where the parties have agreed, before or after a dispute has arisen, to resolve the dispute by mediation followed, if settlement is not reached, by arbitration under this Code.",
-                            "Med-Arb under this Code is of two kinds: (a) Same-Neutral Med-Arb, in which the person appointed as mediator continues, if the mediation fails, as the sole arbitrator; and (b) Separate-Neutral Med-Arb, in which the mediator does not serve as arbitrator and the Institute appoints a different person to arbitrate.",
-                            "On registration of a Med-Arb proceeding, the Secretariat shall appoint a mediator and fix the period of the mediation phase, which shall not exceed sixty days unless the parties agree otherwise.",
+                            "In Med-Arb, the mediator shall not act as arbitrator. Where mediation fails, the Secretariat shall appoint a different neutral from the Panel as arbitrator. Parties who wish the same neutral to mediate and arbitrate shall adopt Arb-Med-Arb under Chapter {chap:arb_med_arb}.",
+                            "On registration, the Secretariat shall appoint a mediator from the Panel, unless the parties, by express mutual written consent, nominate a particular neutral and seek only administration of the procedure by the Institute. The mediation phase shall be thirty days from the appointment of the mediator, unless the parties mutually extend it in writing.",
+                            "At any stage before the arbitration phase commences, including before the mediation phase begins, a party may seek urgent interim relief, and the Secretariat shall appoint an Emergency Arbitrator under Chapter {chap:emergency}, other than the mediator, and the request for Med-Arb shall be deemed to be a request for reference to arbitration under Section 21 of the Act for that purpose. If the Emergency Arbitrator is of the opinion that an emergency exists, he shall give the parties an opportunity of hearing and may pass an interim order under Section 17 of the Act. The mediation phase shall stand paused during these proceedings and shall then begin or continue under this Chapter, and {ref:ea_continue} shall apply. For the purposes of {ref:ea_orders}(4), the period of ninety days shall run from the end of the mediation phase.",
                         ],
                     },
                     {
@@ -852,25 +884,85 @@ PARTS = [
                         ],
                     },
                     {
-                        "title": "Dual Role of Neutral (Opt-In / Consent Requirements)",
+                        "title": "Separate Neutral",
                         "body": [
-                            "The parties may choose, in their agreement or at any time before the mediation phase ends, either Same-Neutral Med-Arb or Separate-Neutral Med-Arb.",
-                            "Where the agreement of the parties is silent on whether the mediator may act as arbitrator, the parties shall be deemed to have chosen Same-Neutral Med-Arb, and the mediator shall continue as the sole arbitrator in the arbitration phase, so that the arbitrator is acquainted with the negotiations that took place in the mediation phase.",
-                            "In Separate-Neutral Med-Arb, the Institute shall appoint as arbitrator a person other than the mediator, in accordance with the appointment provisions of this Code.",
-                            "By choosing, or being deemed to have chosen, Same-Neutral Med-Arb, each party agrees that the mediator may act as arbitrator in the same dispute and waives any objection to the arbitrator's appointment on the ground only of the arbitrator's earlier role as mediator.",
+                            "The mediator shall not act as arbitrator, or as representative, counsel or witness of any party, in the arbitration phase or in any other proceeding relating to the dispute.",
+                            "Subject to {ref:ea_continue}, the Secretariat shall appoint the arbitrator from the Panel under {ref:appointment}, and no person who acted as mediator shall be so appointed.",
+                            "Where an agreement provides for Med-Arb under the Code but is silent on whether the mediator may arbitrate, the arbitrator shall be a different neutral.",
+                            "Where an agreement provides that the same neutral shall mediate and then arbitrate, the proceedings shall be conducted as Arb-Med-Arb under Chapter {chap:arb_med_arb}.",
                         ],
                     },
                     {
                         "title": "Protection of Information Disclosed in Mediation Phase",
                         "body": [
                             "In Separate-Neutral Med-Arb, no information disclosed in the mediation phase, and in particular no information given in a private session, shall be placed before the arbitrator or relied upon in the arbitration phase, save with the consent of the party that disclosed it.",
-                            "In Same-Neutral Med-Arb, the arbitrator may take into account the course of the negotiations in the mediation phase; but, so that each party may answer the case against it, the arbitrator shall, before the arbitration phase begins, disclose to all parties the substance of any confidential information received in private session which the arbitrator considers material to the dispute, and shall not rely on any such information that has not been so disclosed.",
                         ],
                     },
                     {
                         "title": "Consent Awards Resulting from Med-Arb Settlements",
                         "body": [
                             "Where the parties settle in the mediation phase, or in the arbitration phase, the settlement shall, at their request, be recorded by an arbitrator appointed for the purpose as an arbitral award on agreed terms under Section 30 of the Act, having the same status and effect as any other arbitral award.",
+                        ],
+                    },
+                ],
+            },
+            {
+                "key": "arb_med_arb",
+                "title": "Arbitration-Mediation-Arbitration (Arb-Med-Arb) Protocol",
+                "inserted": True,
+                "sections": [
+                    {
+                        "title": "Application and Commencement",
+                        "body": [
+                            "This Chapter applies where the parties agree to Arb-Med-Arb, or agree that the same neutral shall mediate and arbitrate their dispute, under the Code.",
+                            "Arb-Med-Arb commences as arbitration on receipt by the Secretariat of a Request for Arbitration under Chapter {chap:commencement}, and the proceedings shall remain arbitral proceedings under the Act throughout.",
+                        ],
+                    },
+                    {
+                        "title": "Constitution of the Neutral Tribunal",
+                        "body": [
+                            "The Neutral Tribunal shall consist of a sole neutral, unless the parties agree on three.",
+                            "The Secretariat shall appoint the Neutral Tribunal from the Panel within seven days of registration. Sub-sections (1), (2) and (6) to (8) of {ref:appointment} shall not apply.",
+                            "Where the parties, by express mutual written consent, nominate a particular neutral and seek only administration of the procedure by the Institute, the Secretariat shall confirm that neutral, subject to sub-section (4).",
+                            "Before appointment, each neutral shall make the disclosures required under Section 12 of the Act.",
+                            "A Neutral Tribunal of three shall mediate jointly or, with the consent of the parties, through one of its members.",
+                            "Where an emergency arbitrator has been appointed under Chapter {chap:emergency}, {ref:ea_continue} shall apply, and sub-section (2) shall operate only if the Institute directs a change or {ref:ea_continue}(2) applies.",
+                        ],
+                    },
+                    {
+                        "title": "Mediation Stage",
+                        "body": [
+                            "Upon its constitution, and before the statement of claim is filed, the Neutral Tribunal shall stay the arbitral proceedings and conduct mediation under Section 30(1) of the Act.",
+                            "The mediation stage shall be thirty days from the first mediation session, unless the parties mutually extend it in writing.",
+                            "The Neutral Tribunal may hold private sessions only with the prior consent of all parties.",
+                            "Where the Neutral Tribunal, on the application of a party or on its own motion, is of the opinion that an emergency exists requiring urgent interim relief, it may defer the mediation stage, give the parties an opportunity of hearing on interim relief, and pass an interim order under Section 17 of the Act. The mediation stage shall then proceed under this Chapter, and its period shall run from the date of the interim order or of the decision declining relief.",
+                            "Before the Neutral Tribunal is constituted, urgent interim relief may be sought under Chapter {chap:emergency}.",
+                        ],
+                    },
+                    {
+                        "title": "Settlement",
+                        "body": [
+                            "If the parties settle the dispute, in whole or in part, the Neutral Tribunal shall terminate the proceedings to that extent and record the settlement as an arbitral award on agreed terms under Section 30 of the Act.",
+                        ],
+                    },
+                    {
+                        "title": "Resumption of Arbitration",
+                        "body": [
+                            "If the dispute, or any part of it, is not settled within the mediation stage, or a party gives written notice ending mediation, the stay shall lift and the same Neutral Tribunal shall continue as the arbitral tribunal on the unsettled issues.",
+                            "Before the arbitration resumes, the Neutral Tribunal shall disclose to all parties the substance of any material information received in a private session, and shall not rely on any information not so disclosed.",
+                            "The arbitration shall then proceed under Part {part:arbitration}, and the award shall be made under Chapter {chap:awards}.",
+                        ],
+                    },
+                    {
+                        "title": "Consent and Waiver",
+                        "body": [
+                            "Agreement to Arb-Med-Arb is each party's consent to the Neutral Tribunal mediating and then arbitrating, and a waiver of any objection based solely on that dual role. No other ground of challenge is affected.",
+                        ],
+                    },
+                    {
+                        "title": "Substitute Arbitrator",
+                        "body": [
+                            "If the law in force does not permit the Neutral Tribunal to continue after mediation, or the mandate of a neutral terminates, the Secretariat shall appoint a substitute from the Panel, and the arbitration shall continue.",
                         ],
                     },
                 ],
@@ -1025,6 +1117,15 @@ PARTS = [
                         "body": [
                             "The Secretariat may issue practice directions, consistent with this Code, on matters of procedure and administration. Practice directions shall be published before they take effect.",
                             "In all matters not expressly provided for in this Code, the Institute, the neutrals, and the parties shall act in the spirit of this Code and shall make every effort to ensure that every award and settlement is enforceable at law.",
+                        ],
+                    },
+                    {
+                        "title": "Transitional Provision for Hybrid Agreements",
+                        "inserted": True,
+                        "eds": NEW,
+                        "body": [
+                            "The amendments to Part {part:hybrid} apply to proceedings commenced on or after the date on which the Institute publishes them.",
+                            "An agreement made before that date which provides for Same-Neutral Med-Arb, or for Med-Arb without specifying the neutral, shall be conducted as Arb-Med-Arb under Chapter {chap:arb_med_arb}, unless all parties agree otherwise in writing.",
                         ],
                     },
                 ],

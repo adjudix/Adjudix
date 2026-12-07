@@ -344,7 +344,7 @@ export const BLOCK_TYPES: BlockType[] = [
         label: "Show",
         type: "select",
         options: [
-          option("panel", "Professional Panel members"),
+          option("panel", "Professional Panel categories"),
           option("members", "All members"),
           option("trainingTracks", "Training tracks"),
           option("studentCourses", "Student courses"),

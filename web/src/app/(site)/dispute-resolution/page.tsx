@@ -49,8 +49,8 @@ const SPECTRUM_EXTRA = [
     description: "Standing dispute resolution for businesses, preserving the commercial relationship.",
   },
   {
-    title: "Hybrid process of Med-Arb",
-    description: "Mediation first, converting to binding arbitration if a settlement isn't reached.",
+    title: "Hybrid Arb-Med-Arb & Med-Arb",
+    description: "Settlement first, a binding award assured — Arb-Med-Arb (our most recommended) keeps the same neutral; Med-Arb moves to a different one.",
   },
 ];
 
@@ -103,7 +103,7 @@ function DisputeResolutionPage() {
       <PageHeader
         eyebrow="Dispute Resolution"
         title="One institute, the full ADR spectrum"
-        intro="From a facilitated conversation to a binding arbitral award, Adjudix administers every point on the alternative dispute resolution spectrum under the Adjudix Code of ADR Procedure, 2026."
+        intro="An Integrated Dispute-Resolution Ecosystem: from a facilitated conversation to a binding arbitral award and its implementation, Adjudix administers every point on the alternative dispute resolution spectrum under the Adjudix Code of ADR Procedure, 2026."
         image={{ src: "/images/columns-detail.jpg", alt: "A classical colonnade" }}
       />
 

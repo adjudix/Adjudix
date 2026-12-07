@@ -16,11 +16,11 @@ import { DEFAULT_SETTINGS, type ConsultationOffer } from "@/lib/site-settings";
 const SHOW_AFTER_INTRO_MS = 60_000;
 const SEEN_KEY = "adjudix-consultation-popup-seen";
 
-// The offer window ends at midnight after an irregular 3–5 day cycle, so the
-// deadline isn't an obvious daily reset. Cycle lengths come from a fixed
-// sequence, so every visitor (and every reload) sees the same deadline.
+// The offer window runs for 30 days (client, 7 Dec 2026) and ends at
+// midnight. Windows are counted from a fixed date, so every visitor (and
+// every reload) sees the same deadline.
 const CYCLE_EPOCH = new Date(2026, 0, 1).getTime();
-const CYCLE_DAYS = [4, 3, 5, 4, 5, 3, 4];
+const CYCLE_DAYS = [30];
 const DAY_MS = 86_400_000;
 
 function offerDeadline(now: number) {

@@ -4,7 +4,7 @@
 // Panel and Our Esteemed Members.
 
 export type MembershipTier = "honorary" | "fellow" | "associate" | "affiliate" | "student";
-export type Profession = "lawyers" | "ca-cs" | "engineers" | "architects" | "students";
+export type Profession = "lawyers" | "ca-cs" | "engineers" | "architects" | "corporate" | "students";
 
 export interface Member {
   name: string;
@@ -35,7 +35,35 @@ export const PROFESSIONS: { id: Profession; numeral: string; title: string; desc
   { id: "ca-cs", numeral: "II", title: "CA / CS", description: "Chartered accountants and company secretaries for financial, accounts, and corporate disputes." },
   { id: "engineers", numeral: "III", title: "Engineers", description: "Civil and IT engineers for construction, technology, and technical disputes." },
   { id: "architects", numeral: "IV", title: "Architects & Interior Designers", description: "Architects and interior designers for design, construction, fit-out, and property disputes." },
+  { id: "corporate", numeral: "V", title: "Corporate Officials", description: "Senior corporate officials for commercial, management, and workplace disputes." },
 ];
+
+// The streams our Professional Panel is drawn from (client, 7 Dec 2026).
+// Names are kept confidential; the page lists only these categories.
+export const PANEL_CATEGORIES: { title: string; description: string }[] = [
+  { title: "Retired Judges", description: "Retired Hon'ble Judges of the Supreme Court and High Courts, and retired Learned Judges of the Subordinate Courts." },
+  { title: "Designated Senior Advocates", description: "Senior Advocates designated by the Hon'ble Supreme Court and the Hon'ble High Courts." },
+  { title: "Lawyers", description: "Advocates of the Supreme Court and High Courts, government counsel, and corporate lawyers." },
+  { title: "Retired Senior Civil Servants", description: "Retired senior officers of the civil services, for public-sector, regulatory, and administrative disputes." },
+  { title: "Retired Senior Armed Forces Officers", description: "Retired senior officers of the Army, Navy, and Air Force." },
+  { title: "Chartered Accountants", description: "For financial, accounting, audit, and tax-related disputes." },
+  { title: "Company Secretaries", description: "For corporate governance, compliance, and shareholder disputes." },
+  { title: "Civil Engineers", description: "For construction, infrastructure, and project disputes." },
+  { title: "IT Engineers", description: "For software, technology, and data disputes." },
+  { title: "Architects", description: "For design, construction, and property disputes." },
+  { title: "Interior Designers", description: "For fit-out, interiors, and workmanship disputes." },
+  { title: "Corporate Officials", description: "For commercial, management, and workplace disputes." },
+  { title: "Other Specialists", description: "Any other stream of expertise a dispute calls for." },
+];
+
+// Why the panel's names are not published, in the client's words (7 Dec 2026).
+export const PANEL_CONFIDENTIALITY = {
+  title: "Names kept confidential, expertise on record.",
+  body: "Our objective is to keep the names of our panel confidential, for fair and unbiased adjudication — while letting our clients see that we have a panel of professionals from several streams, so that every matter is decided by the right expert.",
+  requestTitle: "Seeking the list of experts on our panel?",
+  requestBody: "Mail us with a valid reason for seeking the list of the professional experts on our panel. We will consider the reason and, if it is reasonable, share the list with you.",
+  email: "query@adjudixADR.com",
+};
 
 export const IDENTITY_NOTE = {
   title: "Known by merit, not by face.",
@@ -64,6 +92,9 @@ export const MEMBERS: Member[] = [
   { name: "Mr. Abhishek Bhandari", credentials: "I.T. Engineer", tier: "fellow", profession: "engineers", panel: true },
   { name: "Mr. Saransh Tiwari", credentials: "I.T. Engineer", tier: "fellow", profession: "engineers", panel: true },
   { name: "Mrs. Mamta Sharma", credentials: "Architect", tier: "fellow", profession: "architects", panel: true },
+  // Fellows added by the client on 7 Dec 2026.
+  { name: "Mr. Anuj Sharma", credentials: "Corporate Official", tier: "fellow", profession: "corporate", panel: true },
+  { name: "Ms. Diksha Bhatt", credentials: "Corporate Official", tier: "fellow", profession: "corporate", panel: true },
   { name: "Ms. Kavita Sharma", credentials: "High Court Advocate", tier: "associate", profession: "lawyers" },
   { name: "Mr. Abhishek Mantri", credentials: "High Court Advocate", tier: "associate", profession: "lawyers" },
   { name: "Mr. Aditya Bharti", credentials: "High Court Advocate", tier: "associate", profession: "lawyers" },

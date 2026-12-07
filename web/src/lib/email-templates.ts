@@ -27,7 +27,7 @@ const SANS = "'Segoe UI',Helvetica,Arial,sans-serif";
 
 const ORG = "Adjudix Dispute Resolution Institute";
 // The tagline under the logo (client, Oct 2026).
-const MOTTO = "Dispute Resolved & Implemented under one Roof";
+const MOTTO = "Dispute Resolved & Implemented at your Doorstep";
 
 export interface Submission {
   reference: string;

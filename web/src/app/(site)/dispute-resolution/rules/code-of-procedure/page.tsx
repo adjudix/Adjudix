@@ -26,7 +26,7 @@ const PARTS = [
   { title: "Part II · Common Procedural Rules", body: "Commencement and pleadings, case management, virtual, physical, and hybrid hearings, interim measures, and evidence." },
   { title: "Part III · Arbitration Procedure", body: "The arbitral tribunal, emergency arbitration, fast-track procedure, and the making, form, and correction of awards." },
   { title: "Part IV · Mediation & Conciliation Procedures", body: "Mediation, conciliation, and the Adjudix Lok Adalat — a one-day sitting for confidential settlement proposals." },
-  { title: "Part V · Hybrid Processes (Med-Arb)", body: "The Med-Arb Protocol: transition from mediation to arbitration, consent requirements, and protection of mediation disclosures." },
+  { title: "Part V · Hybrid Processes (Med-Arb and Arb-Med-Arb)", body: "The Med-Arb Protocol with separate neutrals, and the Arb-Med-Arb Protocol — one Neutral Tribunal that mediates within the arbitration and then decides — with consent, interim relief, and protection of mediation disclosures." },
   { title: "Part VI · Corporate & Commercial ADR", body: "Shareholder and board disputes, cross-border commercial ADR, financial and M&A disputes, and IP and technology disputes." },
   { title: "Part VII · Enforcement, Costs, & Miscellaneous", body: "Implementation and enforcement of awards in India and abroad, fees and costs, confidentiality, ethics, and grievance redressal." },
 ];

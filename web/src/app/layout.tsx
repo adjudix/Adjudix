@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/site-url";
 import "./globals.css";
 
 const DESCRIPTION =
-  "Dispute resolution and assured implementation under one roof — arbitration, mediation, conciliation, Lok Adalat, emergency, hybrid, and corporate ADR.";
+  "An Integrated Dispute-Resolution Ecosystem — dispute resolution and assured implementation under one roof: arbitration, mediation, conciliation, Lok Adalat, emergency, hybrid Arb-Med-Arb, and corporate ADR.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

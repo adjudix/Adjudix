@@ -42,14 +42,13 @@ async function RegisterPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="overflow-x-auto rounded-lg border border-border">
-          <table className="w-full min-w-[44rem] border-collapse text-left font-body text-sm">
+          <table className="w-full min-w-[36rem] border-collapse text-left font-body text-sm">
             <thead className="bg-surface text-xs uppercase tracking-wide text-text-muted">
               <tr>
                 <th scope="col" className="px-4 py-3 font-semibold">Membership code</th>
                 <th scope="col" className="px-4 py-3 font-semibold">Name</th>
                 <th scope="col" className="px-4 py-3 font-semibold">Membership</th>
                 <th scope="col" className="px-4 py-3 font-semibold">Profession</th>
-                <th scope="col" className="px-4 py-3 font-semibold">Panel Arbitrator</th>
               </tr>
             </thead>
             <tbody>
@@ -61,7 +60,6 @@ async function RegisterPage() {
                     {TIERS[member.tier].label} [{TIERS[member.tier].postNominal}]
                   </td>
                   <td className="px-4 py-2.5 text-text-muted">{professionTitle(member)}</td>
-                  <td className="px-4 py-2.5 text-text-muted">{member.panel ? "Yes" : "—"}</td>
                 </tr>
               ))}
             </tbody>

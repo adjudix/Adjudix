@@ -76,6 +76,14 @@ export const EMERGENCY_UPLIFT = 0.15;
 export const FAST_TRACK_UPLIFT = 0.15;
 export const GST_RATE = 0.18;
 
+// International dispute resolution (client, 7 Dec 2026): a separate head,
+// quoted in pounds sterling and US dollars, at a multiple of the Indian fee.
+// The multiple is applied silently — the client asked that it not be shown.
+// Exchange rates are rupees per unit, set in the console.
+export type ForeignCurrency = "GBP" | "USD";
+export const INTERNATIONAL_MULTIPLIER = 1.25;
+export const EXCHANGE_RATES: Record<ForeignCurrency, number> = { GBP: 117, USD: 88 };
+
 // Four equal instalments, all deposited by the claimant (client, Oct 2026).
 // Who finally bears them is the neutral's call in the award (see TERMS).
 export const PAYMENT_SCHEDULE = [
@@ -95,7 +103,7 @@ export const TERMS = [
   "The arbitrator's fee carries no GST. All other charges carry GST at 18%.",
   "For disputes that cannot be quantified, Adjudix fixes the fee on the facts of the case.",
   "Arbitrators receive a travelling allowance of ₹1,000 per local sitting. Outstation sittings are paid at actuals, subject to ₹10,000 a day in metropolitan cities and ₹7,500 a day elsewhere (or ₹5,000 a day without vouchers).",
-  "International arbitration fees are fixed in US dollars at registration and confirmed to the parties in writing.",
+  "International dispute resolution is a separate head: its fees are quoted in pounds sterling (£) and US dollars ($), fixed at registration and confirmed to the parties in writing.",
 ];
 
 /** Every rate in one object — the shape the console's Fee schedule edits. */
@@ -110,6 +118,8 @@ export interface FeeSchedule {
   fastTrackUplift: number;
   emergencyUplift: number;
   gstRate: number;
+  internationalMultiplier: number;
+  exchangeRates: Record<ForeignCurrency, number>;
   paymentSchedule: { share: string; when: string }[];
   terms: string[];
 }
@@ -125,6 +135,8 @@ export const DEFAULT_FEE_SCHEDULE: FeeSchedule = {
   fastTrackUplift: FAST_TRACK_UPLIFT,
   emergencyUplift: EMERGENCY_UPLIFT,
   gstRate: GST_RATE,
+  internationalMultiplier: INTERNATIONAL_MULTIPLIER,
+  exchangeRates: EXCHANGE_RATES,
   paymentSchedule: PAYMENT_SCHEDULE,
   terms: TERMS,
 };
@@ -182,6 +194,33 @@ export function estimateFees(
     ...parts,
     total: parts.filing + parts.tribunal + parts.admin + parts.gst,
   };
+}
+
+/**
+ * The fee for an international dispute, in pounds or dollars: the claim is
+ * converted to rupees, priced on the Indian schedule, and each part is
+ * raised by the international multiple and converted back.
+ */
+export function estimateInternationalFees(
+  amount: number,
+  currency: ForeignCurrency,
+  arbitrators: 1 | 3,
+  fastTrack: boolean,
+  schedule: FeeSchedule = DEFAULT_FEE_SCHEDULE,
+  emergency = false,
+): FeeEstimate {
+  const rate = schedule.exchangeRates?.[currency] || EXCHANGE_RATES[currency];
+  const multiple = schedule.internationalMultiplier || INTERNATIONAL_MULTIPLIER;
+  const inr = estimateFees(amount * rate, arbitrators, fastTrack, schedule, emergency);
+  const out = (value: number) => Math.round((value * multiple) / rate);
+  const parts = {
+    filing: out(inr.filing),
+    tribunalPerArbitrator: out(inr.tribunalPerArbitrator),
+    tribunal: out(inr.tribunalPerArbitrator) * arbitrators,
+    admin: out(inr.admin),
+    gst: out(inr.gst),
+  };
+  return { ...inr, ...parts, total: parts.filing + parts.tribunal + parts.admin + parts.gst };
 }
 
 export function formatSlab(slab: Slab) {

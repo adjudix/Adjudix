@@ -63,13 +63,14 @@ export const NAV_GROUPS: NavGroup[] = [
       {
         label: "Mechanisms & Services",
         links: [
-          { label: "Hybrid ADR Mechanism", href: "/dispute-resolution/hybrid", highlight: true },
+          { label: "Hybrid ADR (Arb-Med-Arb & Med-Arb)", href: "/dispute-resolution/hybrid", highlight: true },
           { label: "Arbitration", href: "/dispute-resolution/arbitration" },
           { label: "Mediation", href: "/dispute-resolution/mediation" },
           { label: "Conciliation", href: "/dispute-resolution/conciliation" },
           { label: "Adjudix Lok Adalat", href: "/dispute-resolution/lok-adalat", highlight: true },
           { label: "Emergency Arbitration", href: "/dispute-resolution/emergency", highlight: true },
           { label: "Corporate Dispute Resolution", href: "/dispute-resolution/corporate", highlight: true },
+          { label: "Sample Agreements", href: "/dispute-resolution/sample-agreements" },
         ],
       },
     ],

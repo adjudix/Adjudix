@@ -35,9 +35,19 @@ const DOCS = [
     href: "/dispute-resolution/rules/offline-handbook",
   },
   {
+    title: "Handbook for Panel Neutrals",
+    description: "How arbitrators, mediators, and Neutral Tribunals on our panel apply the Code in practice.",
+    href: "/dispute-resolution/rules/neutrals-handbook",
+  },
+  {
     title: "Model Clauses",
-    description: "Ready-to-insert arbitration, mediation, and emergency-relief clause language.",
+    description: "Ready-to-insert clause language — Hybrid Arb-Med-Arb, our most recommended, and every other mechanism.",
     href: "/dispute-resolution/model-clauses",
+  },
+  {
+    title: "Sample Agreements",
+    description: "Pre-drafted agreements in Word format, with the Arb-Med-Arb clause built in.",
+    href: "/dispute-resolution/sample-agreements",
   },
   {
     title: "Rules & Fees Calculator",

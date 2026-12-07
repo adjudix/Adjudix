@@ -55,7 +55,7 @@ export const CODE_EDITIONS: CodeEdition[] = [
       "Builds on 2021 to cover every mechanism the Institute offers, online, offline, and hybrid.",
     additions: [
       "Emergency Arbitration",
-      "Hybrid Med-Arb Protocol",
+      "Hybrid Med-Arb and Arb-Med-Arb Protocols",
       "Adjudix Lok Adalat",
       "Global implementation of awards and settlements",
       "Mediation Act, 2023 and Bharatiya Sakshya Adhiniyam, 2023",

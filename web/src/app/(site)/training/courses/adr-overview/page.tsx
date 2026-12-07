@@ -22,7 +22,7 @@ function Page() {
       ]}
       curriculum={[
         { title: "The ADR spectrum", body: "Negotiation, conciliation, mediation, Lok Adalat, and arbitration — and how they trade control for finality." },
-        { title: "Emergency, hybrid, and corporate ADR", body: "Emergency arbitration, Med-Arb, and standing corporate dispute resolution." },
+        { title: "Emergency, hybrid, and corporate ADR", body: "Emergency arbitration, Arb-Med-Arb and Med-Arb, and standing corporate dispute resolution." },
         { title: "Online and offline proceedings", body: "How the same procedure runs on the ODR Platform and in person." },
         { title: "Implementation of awards and orders", body: "Enforcing awards and settlements in India and abroad." },
       ]}

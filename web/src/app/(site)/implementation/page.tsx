@@ -15,7 +15,7 @@ function ImplementationPage() {
     <MechanismPage
       eyebrow="Implementation of ADR Orders"
       title="Implementation of ADR Orders & Awards"
-      intro="An award or settlement only matters once it is carried out. Adjudix takes your arbitral award, mediated settlement, or Lok Adalat order through to implementation — in India and globally — so a dispute that is resolved on paper is resolved in fact."
+      intro="An award or settlement only matters once it is carried out. Adjudix takes your arbitral award, mediated settlement, or Lok Adalat order through to implementation — in India and globally — so a dispute that is resolved on paper is resolved in fact. Implementation completes our Integrated Dispute-Resolution Ecosystem."
       howItWorks={[
         {
           title: "Book a consultation",

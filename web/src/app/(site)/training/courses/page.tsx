@@ -1,7 +1,6 @@
 import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import { PageHeader } from "@/components/layout/page-header";
 import { CtaBand } from "@/components/layout/cta-band";
-import { CardGrid } from "@/components/ui/card-grid";
 import Link from "next/link";
 import { getStudentCourses, getTrainingTracks } from "@/lib/content/data";
 import { formatRupees } from "@/lib/training-tracks";
@@ -29,9 +28,46 @@ async function CoursesPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <h2 className="font-heading text-2xl font-semibold text-text">Professional Courses</h2>
-        <div className="mt-8">
-          <CardGrid items={TRACKS} columns={2} />
-        </div>
+        <p className="mt-3 max-w-3xl text-left font-body text-text-muted">
+          For practising lawyers, chartered accountants, company secretaries, engineers, and other
+          professionals working toward panel eligibility. Scholarships are available on every course.
+        </p>
+        <ol className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {TRACKS.map((track, i) => (
+            <li key={track.slug} className="flex flex-col rounded-lg border border-border bg-surface p-6">
+              <span className="font-mono text-xs font-semibold text-primary-ink">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="mt-2 font-heading text-lg font-semibold text-foreground">
+                <Link href={track.href} className="hover:text-primary-ink">
+                  {track.title}
+                </Link>
+              </h3>
+              <p className="mt-2 flex-1 text-left font-body text-sm text-muted-foreground">{track.description}</p>
+              <p className="mt-4 flex flex-wrap items-baseline gap-x-2 font-body text-sm text-text">
+                <span className="font-heading text-base font-semibold">{formatRupees(track.price)}</span>
+                {track.mrp > track.price && (
+                  <s className="text-muted-foreground">{formatRupees(track.mrp)}</s>
+                )}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 font-body text-sm font-medium">
+                <Link
+                  href={applyHref("course", { courseLevel: "Professional Course", course: track.title, status: "Practising professional" })}
+                  className="rounded-full bg-primary px-4 py-2 text-primary-foreground hover:bg-primary-hover"
+                >
+                  Enrol
+                </Link>
+                <Link
+                  href={applyHref("scholarship", { courseLevel: "Professional Course", course: track.title, status: "Practising professional" })}
+                  className="text-primary-ink hover:underline"
+                >
+                  Apply for Scholarship
+                </Link>
+                <Link href={track.href} className="text-muted-foreground hover:text-primary-ink hover:underline">
+                  Details
+                </Link>
+              </div>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section id="student-courses" className="scroll-mt-20 md:scroll-mt-64 bg-surface px-6 py-16">

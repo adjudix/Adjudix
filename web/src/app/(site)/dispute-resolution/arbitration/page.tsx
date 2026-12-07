@@ -56,7 +56,7 @@ function ArbitrationPage() {
         },
         {
           question: "Can we try mediation first and still get a binding award?",
-          answer: "Yes. Our Hybrid ADR Mechanism (Med-Arb) starts with mediation and converts to binding arbitration if a settlement isn't reached.",
+          answer: "Yes. Hybrid Arb-Med-Arb, our most recommended procedure, pauses the arbitration for mediation by the same Neutral Tribunal and resumes it for a final award if a settlement isn't reached. Hybrid Med-Arb starts with mediation and moves to a different neutral for the arbitration.",
         },
         {
           question: "Can arbitration be conducted online or offline?",

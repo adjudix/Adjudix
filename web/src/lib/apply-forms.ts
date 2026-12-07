@@ -472,7 +472,7 @@ const FORMS: ApplyForm[] = [
         name: "mechanism",
         label: "Preferred dispute mechanism",
         type: "select",
-        options: ["Arbitration", "Mediation", "Med-Arb", "Not sure — advise me"],
+        options: ["Arb-Med-Arb (recommended)", "Arbitration", "Mediation", "Med-Arb", "Not sure — advise me"],
         half: true,
       },
       { name: "deadline", label: "Needed by (optional)", type: "date", half: true },

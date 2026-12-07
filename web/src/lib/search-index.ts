@@ -56,7 +56,9 @@ const PAGES: SearchItem[] = [
   { group: "Rules", title: "Moral Code (Code of Conduct)", href: "/about/moral-code", keywords: "ethics conduct principles preamble" },
   { group: "Rules", title: "Online Procedure Handbook", href: "/dispute-resolution/rules/online-handbook" },
   { group: "Rules", title: "Offline Procedure Handbook", href: "/dispute-resolution/rules/offline-handbook" },
-  { group: "Rules", title: "Model Clauses", href: "/dispute-resolution/model-clauses", keywords: "arbitration clause template" },
+  { group: "Rules", title: "Model Clauses", href: "/dispute-resolution/model-clauses", keywords: "arbitration clause template arb-med-arb med-arb" },
+  { group: "Rules", title: "Handbook for Panel Neutrals", href: "/dispute-resolution/rules/neutrals-handbook", keywords: "arbitrator mediator neutral guide panel handbook" },
+  { group: "Rules", title: "Sample Agreements", href: "/dispute-resolution/sample-agreements", keywords: "rent agreement partnership deed service agreement nda sale of goods template draft word doc" },
   { group: "Rules", title: "Contract & Clause Drafting", href: "/dispute-resolution/clause-drafting", keywords: "agreement draft" },
 
   // Training

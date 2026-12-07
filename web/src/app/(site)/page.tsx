@@ -224,6 +224,9 @@ async function Home() {
         <div className="mx-auto max-w-6xl px-6">
           <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
             <div className="relative -mt-20 md:-mt-24 max-w-md rounded-lg bg-hero p-8 md:p-10 text-text-on-hero shadow-xl">
+              <p className="mb-3 font-mono text-xs tracking-widest uppercase text-primary">
+                An Integrated Dispute-Resolution Ecosystem
+              </p>
               <h1 className="font-heading text-3xl md:text-4xl font-semibold text-balance">
                 Dispute Resolution and assured Implementation under one roof
               </h1>

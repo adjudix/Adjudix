@@ -1,0 +1,103 @@
+{
+  "title": "Handbook for Panel Neutrals",
+  "status": "Draft for the Institute's review, December 2026",
+  "intro": "A practical guide for every arbitrator, mediator, conciliator, emergency arbitrator, and Neutral Tribunal on the Adjudix Professional Panel. It explains how the Adjudix Code of ADR Procedure, 2026 (as amended) works in practice, from accepting an appointment to signing the award. Where this Handbook and the Code differ, the Code prevails.",
+  "sections": [
+    {
+      "id": "role",
+      "title": "Your role on the Panel",
+      "points": [
+        "You are appointed for your expertise in a stream — law, accounts, engineering, architecture, administration, the armed forces, or corporate management — so that every matter is decided by the right expert.",
+        "Your name is kept confidential by the Institute. Do not publicise your appointment to a particular case, and do not discuss any case outside the proceeding.",
+        "You are bound by the Moral Code of Principles & Doctrines, which forms the Preamble of the Code: independence, impartiality, integrity, confidentiality, diligence, and fairness to every party."
+      ]
+    },
+    {
+      "id": "appointment",
+      "title": "Accepting an appointment",
+      "points": [
+        "Before you accept, check for conflicts and make the written disclosure required by Section 12 of the Arbitration and Conciliation Act, 1996 and Section 28 of the Code, using the Fifth and Seventh Schedules of the Act as your checklist.",
+        "Decline if you cannot give the case the time it needs within the Code's timelines.",
+        "Appointments are made by the Secretariat under Section 27 of the Code — by preference ranking or by a recorded draw of lots — or confirmed where the parties have nominated you by express mutual written consent.",
+        "Your duty of disclosure continues throughout: disclose any new circumstance at once, in writing, to the parties and the Secretariat."
+      ]
+    },
+    {
+      "id": "arb-med-arb",
+      "title": "Sitting as a Neutral Tribunal in Arb-Med-Arb",
+      "points": [
+        "Arb-Med-Arb is the Institute's most recommended procedure (Chapter XI-A). The proceedings are an arbitration from start to finish; you mediate within them under Section 30 of the Act.",
+        "On constitution, and before the statement of claim, stay the arbitration and open the mediation stage. It runs for thirty days from the first mediation session unless the parties extend it in writing (Section 55C).",
+        "Hold private sessions only with the prior consent of all parties. Keep a note of any material information you receive in private.",
+        "If an urgent application for interim relief arrives, you may defer the mediation, hear the parties, and pass an interim order under Section 17 of the Act; the thirty days then run from your order or your decision declining relief.",
+        "Record any settlement as an arbitral award on agreed terms (Section 55D).",
+        "Before resuming the arbitration, disclose to all parties the substance of any material information received in private session, and do not rely on anything you have not disclosed (Section 55E). Then conduct the arbitration as you would any other."
+      ]
+    },
+    {
+      "id": "med-arb",
+      "title": "Mediating or arbitrating in Med-Arb",
+      "points": [
+        "In Med-Arb (Chapter XI), the mediator never arbitrates. If you are the mediator, you will not act as arbitrator, counsel, or witness in any proceeding on the dispute (Section 53).",
+        "The mediation phase lasts thirty days from your appointment unless the parties extend it in writing (Section 51).",
+        "If you are appointed as the arbitrator after a failed mediation, nothing from the mediation — and in particular nothing from a private session — may be placed before you without the consent of the party that disclosed it (Section 54)."
+      ]
+    },
+    {
+      "id": "emergency",
+      "title": "Acting as an Emergency Arbitrator",
+      "points": [
+        "Decide urgent applications within the Code's timelines (Chapter VII). A protective preliminary order without notice must be decided within twenty-four hours of your appointment (Section 33).",
+        "Unless the Institute directs otherwise or the parties have nominated a neutral, you will continue in the further proceedings — as sole or presiding arbitrator, as the Neutral Tribunal in Arb-Med-Arb, or as the arbitrator (never the mediator) in Med-Arb (Section 34A).",
+        "Before you continue, make a fresh disclosure under Section 12 of the Act."
+      ]
+    },
+    {
+      "id": "mediation",
+      "title": "Mediation and conciliation",
+      "points": [
+        "Help the parties find their own settlement: listen actively, test proposals, and keep the process moving. In conciliation you may also propose terms of settlement (Section 48).",
+        "Everything said in mediation is without prejudice and confidential (Section 45). Explain this to the parties at the first session.",
+        "Settlement agreements must be clear, complete, and signed by the parties; a conciliated settlement authenticated by you has the status of an arbitral award under Section 74 of the Act."
+      ]
+    },
+    {
+      "id": "hearings",
+      "title": "Running the proceedings",
+      "points": [
+        "Hold a preliminary case management conference early (Section 16) and fix a timetable the parties can keep.",
+        "Hearings may be online, offline, or hybrid (Section 18). Online hearings are held on the Adjudix E-Portal or another approved platform, and are recorded as the Code provides.",
+        "Treat the parties equally and give each a full opportunity to present its case. Give reasons for procedural orders that affect a party's rights.",
+        "Use fast-track procedure where the parties have chosen it or the Code requires it: decide on documents unless an oral hearing is necessary (Section 35)."
+      ]
+    },
+    {
+      "id": "awards",
+      "title": "Making the award",
+      "points": [
+        "The award must be in writing, reasoned, signed, dated, and state the seat (Sections 36 and 37). Deal with every issue, including costs and interest.",
+        "Allocate fees and costs applying the principles in the Schedule of Fees — loser pays, equal pay, claimant pays, or proportionate pay — and give reasons for your choice.",
+        "Submit the draft award to the Secretariat for scrutiny of form before signing, where the Code requires it.",
+        "Deal with requests for correction, interpretation, or an additional award within the time the Code allows (Section 39)."
+      ]
+    },
+    {
+      "id": "conduct",
+      "title": "Conduct, confidentiality, and fees",
+      "points": [
+        "Do not communicate with one party about the case in the absence of the other, save as the Code permits for private sessions in mediation.",
+        "Keep all case papers secure and confidential, and return or destroy them when the Secretariat asks (Section 64).",
+        "Accept no gift, hospitality, or payment from a party. Your fees are fixed by the Schedule of Fees and paid through the Institute (Section 62).",
+        "Complaints about a neutral's conduct are dealt with under the Code of Ethics and grievance procedure (Section 65)."
+      ]
+    },
+    {
+      "id": "help",
+      "title": "Getting help",
+      "points": [
+        "The Secretariat supports every neutral on scheduling, the E-Portal, deposits, and the form of orders and awards. Write to secretariat@adjudixADR.com, quoting the case number.",
+        "Training for panel neutrals, including Arb-Med-Arb practice, is offered by the Adjudix Training Institute."
+      ]
+    }
+  ]
+}

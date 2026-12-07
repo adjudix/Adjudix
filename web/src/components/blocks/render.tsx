@@ -24,7 +24,7 @@ import { FeeCalculator } from "@/app/(site)/dispute-resolution/fees/fee-calculat
 import type { Block } from "@/lib/blocks/types";
 import { getArticles, getCodeEditions, getCompetitions, getFeeSchedule, getMembers, getSiteSettings, getStudentCourses, getTrainingTracks } from "@/lib/content/data";
 import { getForm } from "@/lib/forms";
-import { membershipCodes } from "@/lib/members";
+import { membershipCodes, PANEL_CATEGORIES } from "@/lib/members";
 import { renderCodeSection } from "@/lib/pages/code-pages";
 import { formatRupees } from "@/lib/training-tracks";
 import { cn } from "@/lib/utils";
@@ -371,11 +371,26 @@ async function CollectionBlock({ p }: { p: P }) {
   const take = <T,>(items: T[]) => items.slice(0, limit);
   const heading = <Heading title={str(p.heading)} intro={str(p.intro)} dark={p.background === "hero"} />;
   switch (p.source) {
-    case "members":
-    case "panel": {
+    // The panel's names are confidential (client, 7 Dec 2026): show its
+    // categories only.
+    case "panel":
+      return (
+        <Band background={p.background}>
+          {heading}
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {take(PANEL_CATEGORIES).map((category) => (
+              <li key={category.title} className="h-full rounded-lg border border-border bg-surface p-6">
+                <h3 className="font-heading text-lg font-semibold text-text">{category.title}</h3>
+                <p className="mt-2 text-left font-body text-sm text-text-muted">{category.description}</p>
+              </li>
+            ))}
+          </ul>
+        </Band>
+      );
+    case "members": {
       const all = await getMembers();
       const codes = membershipCodes(all);
-      const shown = take(p.source === "panel" ? all.filter((m) => m.panel) : all);
+      const shown = take(all);
       return (
         <Band background={p.background}>
           {heading}
