@@ -100,9 +100,23 @@ export const NAV_GROUPS: NavGroup[] = [
     ],
   },
   { label: "Our Professional Panel", href: "/panel" },
-  { label: "Model Clauses", href: "/dispute-resolution/model-clauses" },
+  {
+    label: "Model Clauses",
+    href: "/dispute-resolution/model-clauses",
+    children: [
+      { label: "Model Clauses", href: "/dispute-resolution/model-clauses" },
+      { label: "Sample Agreements", href: "/dispute-resolution/sample-agreements" },
+    ],
+  },
   { label: "Implementation of ADR Orders", href: "/implementation" },
-  { label: "Contract & Clause Drafting", href: "/dispute-resolution/clause-drafting" },
+  {
+    label: "Contract & Clause Drafting",
+    href: "/dispute-resolution/clause-drafting",
+    children: [
+      { label: "Contract & Clause Drafting", href: "/dispute-resolution/clause-drafting" },
+      { label: "Sample Agreements", href: "/dispute-resolution/sample-agreements" },
+    ],
+  },
 ];
 
 // Second (small) row, left side: services and programmes the client added.

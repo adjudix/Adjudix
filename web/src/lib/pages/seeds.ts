@@ -333,6 +333,13 @@ export const HAND_SEEDS: Record<string, Seed> = {
       { title: "Clause drafted", description: "Our team drafts arbitration, mediation, or emergency-relief clause language suited to the deal." },
       { title: "Review & insert", description: "You review the language with your own counsel, then insert it directly into the agreement." },
     ]),
+    cards("Pre-drafted sample agreements", [
+      { title: "Rent Agreement", description: "Residential, eleven months — with the Arb-Med-Arb clause built in.", href: "/agreements/rent-agreement.docx" },
+      { title: "Partnership Deed", description: "Under the Indian Partnership Act, 1932.", href: "/agreements/partnership-deed.docx" },
+      { title: "Service Agreement", description: "Scope, fees, IP, confidentiality, liability, termination.", href: "/agreements/service-agreement.docx" },
+      { title: "Mutual Non-Disclosure Agreement", description: "Confidential information shared both ways.", href: "/agreements/non-disclosure-agreement.docx" },
+      { title: "Sale and Supply of Goods Agreement", description: "Under the Sale of Goods Act, 1930.", href: "/agreements/sale-of-goods-agreement.docx" },
+    ], { intro: "Ready-to-use Word drafts, each with our most recommended clause — Hybrid Arb-Med-Arb.", background: "surface" }),
     cta("Get your contract reviewed", { label: "Request a Quote", href: "/apply/drafting" }, { label: "See Model Clauses", href: "/dispute-resolution/model-clauses" }, "Start with our free model clauses, or request tailored language for a specific agreement."),
   ],
 

@@ -27,7 +27,7 @@ import { DEFAULT_SETTINGS, type NavGroup, type SecondaryLink } from "@/lib/site-
 import type { SearchItem } from "@/lib/search-index";
 
 const navLinkClass =
-  "inline-flex items-center px-1.5 py-2 text-[0.84rem] font-medium xl:px-2 xl:text-[0.92rem] tracking-tight text-text transition-colors hover:text-primary-ink data-popup-open:text-primary-ink data-open:text-primary-ink rounded-none bg-transparent hover:bg-transparent focus:bg-transparent";
+  "inline-flex items-center px-1.5 py-2 text-[0.84rem] font-medium xl:px-1.5 xl:text-[0.92rem] tracking-tight text-text transition-colors hover:text-primary-ink data-popup-open:text-primary-ink data-open:text-primary-ink rounded-none bg-transparent hover:bg-transparent focus:bg-transparent";
 
 const secondaryLinkClass =
   "inline-flex h-auto items-center p-0 text-xs font-medium text-text-muted transition-colors hover:text-text data-popup-open:text-text data-open:text-text rounded-none bg-transparent hover:bg-transparent focus:bg-transparent";

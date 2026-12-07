@@ -58,6 +58,11 @@ const PAGES: SearchItem[] = [
   { group: "Rules", title: "Offline Procedure Handbook", href: "/dispute-resolution/rules/offline-handbook" },
   { group: "Rules", title: "Model Clauses", href: "/dispute-resolution/model-clauses", keywords: "arbitration clause template arb-med-arb med-arb" },
   { group: "Rules", title: "Handbook for Panel Neutrals", href: "/dispute-resolution/rules/neutrals-handbook", keywords: "arbitrator mediator neutral guide panel handbook" },
+  { group: "Rules", title: "Rent Agreement (sample, Word)", href: "/agreements/rent-agreement.docx", keywords: "rent agreement lease tenancy template draft download" },
+  { group: "Rules", title: "Partnership Deed (sample, Word)", href: "/agreements/partnership-deed.docx", keywords: "partnership deed firm template draft download" },
+  { group: "Rules", title: "Service Agreement (sample, Word)", href: "/agreements/service-agreement.docx", keywords: "service agreement contract template draft download" },
+  { group: "Rules", title: "Non-Disclosure Agreement (sample, Word)", href: "/agreements/non-disclosure-agreement.docx", keywords: "nda confidentiality agreement template draft download" },
+  { group: "Rules", title: "Sale of Goods Agreement (sample, Word)", href: "/agreements/sale-of-goods-agreement.docx", keywords: "sale of goods supply agreement template draft download" },
   { group: "Rules", title: "Sample Agreements", href: "/dispute-resolution/sample-agreements", keywords: "rent agreement partnership deed service agreement nda sale of goods template draft word doc" },
   { group: "Rules", title: "Contract & Clause Drafting", href: "/dispute-resolution/clause-drafting", keywords: "agreement draft" },
 

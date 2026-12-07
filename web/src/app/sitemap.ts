@@ -3,6 +3,7 @@ import path from "node:path";
 import type { MetadataRoute } from "next";
 import { getArticles, getCodeEditions } from "@/lib/content/data";
 import { getPageDoc, listPublishedPagePaths } from "@/lib/pages";
+import { agreementHref, SAMPLE_AGREEMENTS } from "@/lib/sample-agreements";
 import { SITE_URL } from "@/lib/site-url";
 
 // Every static page under src/app, found by walking the folders at build time
@@ -34,6 +35,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...staticRoutes(path.join(process.cwd(), "src/app")),
     ...CODE_EDITIONS.map((edition) => `/dispute-resolution/rules/code-of-procedure/${edition.year}`),
     ...ARTICLES.map((article) => `/knowledge/blog/${article.slug}`),
+    // The downloadable drafts, so search engines index the documents too.
+    ...SAMPLE_AGREEMENTS.map((agreement) => agreementHref(agreement.slug)),
+    "/handbooks/handbook-for-panel-neutrals.docx",
     ...consolePages,
   ];
   // No lastModified: stamping every page with the build date would be
