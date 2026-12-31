@@ -21,9 +21,9 @@ function Page() {
         "Anyone building toward Adjudix's mediator panel",
       ]}
       curriculum={[
-        { title: "Mediation under the Mediation Act, 2023", body: "The statutory framework and how it makes a settlement agreement enforceable." },
+        { title: "Mediation under the Mediation Act, 2023", body: "The statutory framework, and the provisions under which a settlement agreement has effect." },
         { title: "Facilitative technique", body: "Joint and private sessions, active listening, and surfacing real interests behind stated positions." },
-        { title: "Closing a settlement", body: "Turning an agreed outcome into a signed, enforceable settlement agreement." },
+        { title: "Closing a settlement", body: "Turning an agreed outcome into a clear, signed settlement agreement." },
       ]}
     />
   );

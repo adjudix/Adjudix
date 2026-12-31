@@ -18,6 +18,7 @@ const PAGES: SearchItem[] = [
   // Dispute resolution
   { group: "Dispute Resolution", title: "File a Dispute", href: "/odr/file", keywords: "start case claim complaint online" },
   { group: "Dispute Resolution", title: "Respond to a Dispute", href: "/odr/respond", keywords: "notice reply defence respondent" },
+  { group: "Dispute Resolution", title: "Update Case Details", href: "/odr/update", keywords: "recalculate additional fee witnesses documents parties experts increased claim" },
   { group: "Dispute Resolution", title: "Emergency Arbitration", href: "/dispute-resolution/emergency", keywords: "urgent interim relief injunction" },
   { group: "Dispute Resolution", title: "ADR Mechanisms", href: "/dispute-resolution", keywords: "services overview" },
   { group: "Dispute Resolution", title: "Arbitration", href: "/dispute-resolution/arbitration", keywords: "arbitrator award tribunal" },
@@ -32,7 +33,7 @@ const PAGES: SearchItem[] = [
   { group: "Dispute Resolution", title: "Offline Dispute Resolution", href: "/dispute-resolution/offline", keywords: "in person physical" },
   { group: "Dispute Resolution", title: "Ad Hoc Platform", href: "/odr/ad-hoc", keywords: "ad-hoc" },
   { group: "Dispute Resolution", title: "Implementation of Orders & Awards", href: "/implementation", keywords: "enforcement execution recovery" },
-  { group: "Dispute Resolution", title: "Rules & Fees Calculator", href: "/dispute-resolution/fees", keywords: "cost price charges fee schedule" },
+  { group: "Dispute Resolution", title: "Rules & Fees Calculator", href: "/dispute-resolution/fees", keywords: "cost price charges fee schedule refund withdrawal tax sitting charges who pays valuation" },
   { group: "Dispute Resolution", title: "Free Consultation", href: applyHref("consultation"), keywords: "advice talk" },
   { group: "Dispute Resolution", title: "Portal Login", href: "/odr/portal", keywords: "sign in account" },
   { group: "Dispute Resolution", title: "ODR Help & FAQs", href: "/odr/help", keywords: "questions faq" },

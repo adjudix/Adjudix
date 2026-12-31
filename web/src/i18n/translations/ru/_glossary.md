@@ -72,3 +72,13 @@ e.g. "Arbitration and Conciliation Act, {0} (Закон об арбитраже 
 | Portal Login | Вход в портал |
 | practice area | направление практики |
 | New York Convention | Нью-Йоркская конвенция |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | Нейтральный трибунал |
+| award on agreed terms | решение на согласованных условиях |
+| Schedule of Fees | Шкала сборов |
+| case valuation | оценка дела |
+| sitting (Lok Adalat) | заседание |

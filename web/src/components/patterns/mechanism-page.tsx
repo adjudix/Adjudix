@@ -12,6 +12,7 @@ export interface MechanismPageProps {
   legalBasis: string;
   howItWorks: NumberedListItem[];
   faqs?: FaqItem[];
+  ctaTitle?: string;
   filingLabel?: string;
   filingHref?: string;
   panelHref?: string;
@@ -27,6 +28,7 @@ export function MechanismPage({
   legalBasis,
   howItWorks,
   faqs,
+  ctaTitle = `Ready to start ${/^[aeiou]/i.test(title) ? "an" : "a"} ${title.toLowerCase()} case?`,
   filingLabel = "File a Dispute",
   filingHref = "/odr/file",
   panelHref = "/panel",
@@ -67,7 +69,7 @@ export function MechanismPage({
       )}
 
       <CtaBand
-        title={`Ready to start a ${title.toLowerCase()} case?`}
+        title={ctaTitle}
         description="File online through the ODR Platform, or meet the Professional Panel who hear these matters."
         primary={{ label: filingLabel, href: filingHref }}
         secondary={{ label: "View Our Panel", href: panelHref }}

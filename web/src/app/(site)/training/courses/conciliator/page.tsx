@@ -23,7 +23,7 @@ function Page() {
       curriculum={[
         { title: "Conciliation under Indian law", body: "Part III of the Arbitration and Conciliation Act, 1996, and how it differs from mediation and arbitration." },
         { title: "Proposing settlement terms", body: "Techniques for actively proposing terms both sides can accept." },
-        { title: "Drafting settlement agreements", body: "Writing a settlement agreement that carries the same force as an arbitral award on agreed terms." },
+        { title: "Drafting settlement agreements", body: "Writing a settlement agreement that is clear, complete, and ready to be signed and authenticated." },
       ]}
     />
   );

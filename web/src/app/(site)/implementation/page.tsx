@@ -2,6 +2,7 @@ import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import { MechanismPage } from "@/components/patterns/mechanism-page";
 import { applyHref } from "@/lib/apply-forms";
 import { pageMetadata } from "@/lib/seo";
+import { SETTLEMENT_EFFECT } from "@/lib/settlement";
 
 const metadata = pageMetadata({
   title: "Implementation of ADR Orders & Awards",
@@ -35,7 +36,7 @@ function ImplementationPage() {
         },
       ]}
       legalBasisTitle="How enforcement works"
-      legalBasis="A domestic arbitral award is enforced in the same manner as a decree of court under Section 36 of the Arbitration and Conciliation Act, 1996. Foreign awards are enforced under Part II of the Act, which gives effect to the New York Convention, 1958, and awards made in India can be enforced abroad in any Convention country under that country's applicable laws. Mediated settlement agreements are enforceable under the Mediation Act, 2023, and Lok Adalat awards are deemed decrees of a civil court."
+      legalBasis={`A domestic arbitral award is enforced in the same manner as a decree of court under Section 36 of the Arbitration and Conciliation Act, 1996. Foreign awards are enforced under Part II of the Act, which gives effect to the New York Convention, 1958, and awards made in India can be enforced abroad in any Convention country under that country's applicable laws. A mediated or conciliated settlement is recorded in writing. ${SETTLEMENT_EFFECT} Awards of a statutory Lok Adalat, organised under the Legal Services Authorities Act, 1987, are deemed decrees of a civil court.`}
       faqs={[
         {
           question: "Can Adjudix implement an award it did not administer?",

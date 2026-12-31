@@ -13,7 +13,7 @@ function DomesticDisputeResolutionPage() {
   return (
     <MechanismPage
       title="Domestic Dispute Resolution"
-      intro="For disputes between parties within India — commercial, contractual, employment, or civil — resolved under Indian law through whichever mechanism fits the case: arbitration, mediation, conciliation, Lok Adalat, emergency arbitration, hybrid Med-Arb, or corporate ADR."
+      intro="For disputes between parties within India — commercial, contractual, employment, or civil — resolved under Indian law through whichever mechanism fits the case: arbitration, mediation, conciliation, the Adjudix Lok Adalat, emergency arbitration, hybrid Arb-Med-Arb or Med-Arb, or corporate ADR."
       howItWorks={[
         {
           title: "Intake & mechanism fit",
@@ -29,14 +29,14 @@ function DomesticDisputeResolutionPage() {
         },
         {
           title: "Binding outcome",
-          description: "An award, settlement, or consent decree is issued, enforceable under Indian law.",
+          description: "The matter ends in an arbitral award, or in a settlement recorded in writing.",
         },
       ]}
-      legalBasis="Domestic matters are administered under the Arbitration and Conciliation Act, 1996, the Mediation Act, 2023, and — for Lok Adalat referrals — the Legal Services Authorities Act, 1987, alongside the Adjudix Code of ADR Procedure, 2026."
+      legalBasis="Domestic matters are administered under the Arbitration and Conciliation Act, 1996 and the Mediation Act, 2023, alongside the Adjudix Code of ADR Procedure, 2026."
       faqs={[
         {
           question: "Which mechanism should I choose for a domestic dispute?",
-          answer: "It depends on the relationship and the outcome you need: arbitration for a binding award, mediation or conciliation to preserve a relationship, Lok Adalat for eligible matters, emergency arbitration for urgent interim relief, hybrid Med-Arb to try settlement before a binding award, or corporate ADR for an ongoing business relationship. Each has its own page under Dispute Resolution.",
+          answer: "It depends on the relationship and the outcome you need: arbitration for a binding award, mediation or conciliation to preserve a relationship, the Adjudix Lok Adalat for a one-day settlement sitting, emergency arbitration for urgent interim relief, hybrid Arb-Med-Arb or Med-Arb to try settlement before a binding award, or corporate ADR for an ongoing business relationship. Each has its own page under Dispute Resolution.",
         },
         {
           question: "Do both parties need to be based in India?",

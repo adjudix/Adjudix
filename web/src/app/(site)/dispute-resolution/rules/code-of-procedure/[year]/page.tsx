@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import type { ReactNode } from "react";
+import { EnglishVersion } from "@/components/i18n/english-version";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CODE_EDITIONS as BUILT_IN_EDITIONS } from "@/lib/code-editions";
@@ -219,9 +220,12 @@ export default async function CodeReaderPage({ params }: PageProps<"/dispute-res
                 </div>
               ))}
             </dl>
-            <a href={edition.pdf} download className={cn(buttonVariants({ variant: "primary", size: "lg" }), "self-start sm:self-auto")}>
-              Download PDF &middot; {edition.pages} pages
-            </a>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <EnglishVersion href={edition.pdf} className="text-text-on-hero" />
+              <a href={edition.pdf} download className={buttonVariants({ variant: "primary", size: "lg" })}>
+                Download PDF
+              </a>
+            </div>
           </div>
         </div>
       </section>

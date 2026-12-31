@@ -57,3 +57,13 @@ Register: Brazilian-neutral, formal (impersonal constructions or "você/o(a) sen
 | study material | material de estudo |
 | case management | gestão de casos |
 | enquiry / query | consulta |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | Tribunal Neutro |
+| award on agreed terms | sentença em termos acordados |
+| Schedule of Fees | Tabela de Custas |
+| case valuation | valor do caso |
+| sitting (Lok Adalat) | sessão |

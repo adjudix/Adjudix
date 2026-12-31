@@ -69,3 +69,13 @@ Indian statutes: English title, then a short Arabic gloss in parentheses on firs
 | impartiality / independence | الحياد / الاستقلال |
 | disclosure | الإفصاح |
 | console (admin) | لوحة التحكم |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | الهيئة المحايدة |
+| award on agreed terms | الحكم بالشروط المتفق عليها |
+| Schedule of Fees | جدول الرسوم |
+| case valuation | تقدير قيمة القضية |
+| sitting (Lok Adalat) | جلسة |

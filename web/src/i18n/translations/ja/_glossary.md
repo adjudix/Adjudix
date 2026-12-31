@@ -61,3 +61,13 @@ Statutes: English title kept, first time in a string followed by a gloss, e.g. "
 | case | 事件 |
 | enrolment / empanelment | 登録 / パネル登録 |
 | query | 問い合わせ |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | 中立廷 |
+| award on agreed terms | 合意に基づく仲裁判断 |
+| Schedule of Fees | 料金表 |
+| case valuation | 事件評価額 |
+| sitting (Lok Adalat) | 期日 |

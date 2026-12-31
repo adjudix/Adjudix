@@ -382,7 +382,8 @@ def write(doc):
 
     para(f"IN WITNESS WHEREOF the parties have signed this {doc['word']} on the date and at the place first written above.")
     for who in doc["signatories"]:
-        para(f"\n_____________________________\n{who}\nName: [name]\nSignature and date", center=False)
+        # Left, not justified: Word stretches a justified line that ends in a break.
+        para(f"\n_____________________________\n{who}\nName: [name]\nSignature and date").alignment = WD_ALIGN_PARAGRAPH.LEFT
     para("WITNESSES:", bold=True)
     para("1. Name, address, and signature: _____________________________")
     para("2. Name, address, and signature: _____________________________")

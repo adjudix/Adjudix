@@ -1,6 +1,7 @@
 import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import { PageHeader } from "@/components/layout/page-header";
 import { ApplyFormBody } from "@/components/patterns/apply-form";
+import { FeeDetailsPrefill } from "./fee-details-prefill";
 import { FORM_DEFAULTS, getForm } from "@/lib/forms";
 import { pageMetadata } from "@/lib/seo";
 
@@ -23,7 +24,9 @@ async function FileDisputePage() {
       />
 
       <section className="mx-auto max-w-2xl px-6 py-16">
-        <ApplyFormBody form={form} />
+        <FeeDetailsPrefill>
+          <ApplyFormBody form={form} />
+        </FeeDetailsPrefill>
       </section>
     </main>
   );

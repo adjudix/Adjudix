@@ -36,7 +36,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
     slug: "hybrid-arb-med-arb",
     title: "Hybrid Arb-Med-Arb Clause",
     recommended: true,
-    useWhen: "Arbitration begins, pauses for mediation by the same neutral, and resumes for a final award if mediation fails.",
+    useWhen: "Arbitration begins, pauses for mediation by the same Neutral Tribunal, and resumes for a final award if mediation fails.",
     variants: [
       {
         number: "1",
@@ -44,7 +44,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
         paragraphs: [
           { number: "1.1", text: "Any dispute, controversy, difference or claim arising out of or in connection with this Agreement, including its existence, formation, interpretation, performance, breach, termination, validity or invalidity (a \"Dispute\"), shall be finally resolved by Hybrid Arb-Med-Arb administered by the Adjudix Dispute Resolution Institute (\"Adjudix\") (www.adjudixADR.com) through a [Sole] Neutral Tribunal, under the Adjudix Code of ADR Procedure in force at commencement (the \"Code\")." },
           { number: "1.2", text: "The Neutral Tribunal shall be appointed by Adjudix from its Panel, unless the Parties, by express mutual written consent, nominate a particular neutral and seek only administration of the procedure by Adjudix." },
-          { number: "1.3", text: "The arbitration shall stand stayed while the Neutral Tribunal mediates for 30 days under Section 30 of the Arbitration and Conciliation Act, 1996 (the \"Act\"), unless the Parties mutually extend this period in writing. Any settlement shall be recorded as an award on agreed terms." },
+          { number: "1.3", text: "The arbitration shall stand stayed while the Neutral Tribunal mediates for 30 days under Section 30 of the Arbitration and Conciliation Act, 1996 (the \"Act\"), which the Parties may extend in writing by up to 30 more days. Any settlement shall be recorded as an award on agreed terms." },
           { number: "1.4", text: "Before the Neutral Tribunal is constituted, a Party may seek urgent interim relief from an Emergency Arbitrator appointed by Adjudix from its Panel under the Code. Unless Adjudix directs otherwise, or the Parties have nominated a neutral as provided above, the Emergency Arbitrator shall continue as the Neutral Tribunal." },
           { number: "1.5", text: "If the Neutral Tribunal is of the opinion that an emergency exists, it may defer the mediation stage, hear the Parties on interim relief and pass such interim order under Section 17 of the Act as it deems fit. The mediation shall then proceed under this clause and the Code, and the 30-day period shall run from the date of that order or decision." },
           { number: "1.6", text: "If the Dispute is not settled, the same Neutral Tribunal shall continue as arbitral tribunal and render a final and binding award. Information given in a private session shall not be relied on unless disclosed to the other Party. If the law bars the Neutral Tribunal from continuing, Adjudix shall appoint another arbitrator from its Panel." },
@@ -65,7 +65,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
         title: "Hybrid Med-Arb Clause",
         paragraphs: [
           { number: "2.1", text: "Any dispute, controversy, difference or claim arising out of or in connection with this Agreement, including its existence, formation, interpretation, performance, breach, termination, validity or invalidity (a \"Dispute\"), shall be resolved by Hybrid Med-Arb administered by the Adjudix Dispute Resolution Institute (\"Adjudix\") (www.adjudixADR.com) under the Adjudix Code of ADR Procedure in force at commencement (the \"Code\")." },
-          { number: "2.2", text: "The Dispute shall first be mediated by a mediator appointed by Adjudix from its Panel, unless the Parties, by express mutual written consent, nominate a particular mediator and seek only administration of the procedure by Adjudix. The mediation shall last 30 days from appointment, unless the Parties mutually extend this period in writing. A signed settlement shall bind the Parties." },
+          { number: "2.2", text: "The Dispute shall first be mediated by a mediator appointed by Adjudix from its Panel, unless the Parties, by express mutual written consent, nominate a particular mediator and seek only administration of the procedure by Adjudix. The mediation shall last 30 days from appointment, which the Parties may extend in writing by up to 30 more days. A signed settlement shall bind the Parties." },
           { number: "2.3", text: "At any stage before the arbitration begins, a Party may seek urgent interim relief from an Emergency Arbitrator appointed by Adjudix from its Panel, other than the mediator. If the Emergency Arbitrator is of the opinion that an emergency exists, the Parties shall be heard and an interim order may be passed under Section 17 of the Arbitration and Conciliation Act, 1996 (the \"Act\"). The mediation period shall stand paused meanwhile, and the mediation shall then begin or continue under this clause and the Code." },
           { number: "2.4", text: "If the Dispute is not settled, the Emergency Arbitrator, if any, shall act as sole arbitrator, unless Adjudix directs otherwise or the Parties have nominated an arbitrator; failing which Adjudix shall appoint a different person from its Panel. The arbitrator shall render a final and binding award. The mediator shall not act as arbitrator, counsel or witness." },
           { number: "2.5", text: "Seat: [City]. Language: English. Venue: online or offline, as agreed or as the neutral directs. Governing law: India. The courts at [City] shall have exclusive jurisdiction under the Act." },
@@ -122,7 +122,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
         title: "Mediation Clause",
         paragraphs: [
           { number: "5.1", text: "Any dispute, controversy, difference or claim arising out of or in connection with this Agreement, including its existence, formation, interpretation, performance, breach, termination, validity or invalidity (a \"Dispute\"), shall first be referred to mediation administered by the Adjudix Dispute Resolution Institute (\"Adjudix\") (www.adjudixADR.com) under the Adjudix Code of ADR Procedure in force at commencement." },
-          { number: "5.2", text: "No Party shall begin litigation or arbitration until mediation has been attempted for [60] days, except to seek urgent interim relief or to stop a claim from becoming time-barred." },
+          { number: "5.2", text: "No Party shall begin litigation or arbitration until mediation has been attempted for 30 days, which the Parties may extend in writing by up to 30 more days, except to seek urgent interim relief or to stop a claim from becoming time-barred." },
           { number: "5.3", text: "A signed settlement shall bind the Parties. Venue: [City], online or offline. Language: English. Proceedings are confidential." },
         ],
       },
@@ -140,7 +140,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
         paragraphs: [
           { number: "6.1", text: "Any dispute, controversy, difference or claim arising out of or in connection with this Agreement, including its existence, formation, interpretation, performance, breach, termination, validity or invalidity (a \"Dispute\"), shall first be referred to conciliation administered by the Adjudix Dispute Resolution Institute (\"Adjudix\") (www.adjudixADR.com) under the Adjudix Code of ADR Procedure in force at commencement and Part III of the Arbitration and Conciliation Act, 1996 (the \"Act\")." },
           { number: "6.2", text: "No Party shall begin litigation or arbitration until conciliation has been attempted for [45] days, except to seek urgent interim relief or to preserve its rights." },
-          { number: "6.3", text: "A settlement signed by the Parties and authenticated by the conciliator shall have the status of an arbitral award under Section 74 of the Act. The conciliator shall not act as arbitrator, counsel or witness. Venue: [City], online or offline. Language: English." },
+          { number: "6.3", text: "A settlement signed by the Parties and authenticated by the conciliator shall have effect under whichever of the following provisions is in force and applicable on the date of settlement: Sections 30, 36, 73 and 74 of the Act, and Section 27 of the Mediation Act, 2023. The conciliator shall not act as arbitrator, counsel or witness. Venue: [City], online or offline. Language: English." },
         ],
       },
     ],
@@ -149,7 +149,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
     number: "7",
     slug: "lok-adalat",
     title: "Adjudix Lok Adalat Clause",
-    useWhen: "A one-day settlement sitting, with the settlement enforceable as an arbitral award.",
+    useWhen: "A private, one-day settlement sitting before a separate conciliator.",
     variants: [
       {
         number: "7",
@@ -157,7 +157,7 @@ export const MODEL_CLAUSES: ModelClause[] = [
         paragraphs: [
           { number: "7.1", text: "Any dispute, controversy, difference or claim arising out of or in connection with this Agreement, including its existence, formation, interpretation, performance, breach, termination, validity or invalidity (a \"Dispute\"), shall first be referred to the Adjudix Lok Adalat under Chapter X-A of the Adjudix Code of ADR Procedure (www.adjudixADR.com). It is conducted as conciliation under Part III of the Arbitration and Conciliation Act, 1996 (the \"Act\"), and is not a Lok Adalat under the Legal Services Authorities Act, 1987." },
           { number: "7.2", text: "No Party shall begin litigation or arbitration until a sitting has been held within [30] days, except to seek urgent interim relief or to stop a claim from becoming time-barred." },
-          { number: "7.3", text: "A settlement signed by the Parties and authenticated by the presiding neutral shall have the status of an arbitral award under Section 74 of the Act. Venue: [City], online or offline. Language: English." },
+          { number: "7.3", text: "A settlement signed by the Parties and authenticated by the presiding neutral shall have effect under whichever of the following provisions is in force and applicable on the date of settlement: Sections 30, 36, 73 and 74 of the Act, and Section 27 of the Mediation Act, 2023. Venue: [City], online or offline. Language: English." },
         ],
       },
     ],

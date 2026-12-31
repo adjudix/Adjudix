@@ -2,6 +2,7 @@ import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import Link from "next/link";
 import { MechanismPage } from "@/components/patterns/mechanism-page";
 import { pageMetadata } from "@/lib/seo";
+import { SETTLEMENT_EFFECT } from "@/lib/settlement";
 
 const metadata = pageMetadata({
   title: "Hybrid ADR Mechanisms (Arb-Med-Arb & Med-Arb)",
@@ -20,7 +21,7 @@ const PROCEDURES = [
     neutral: "The same Neutral Tribunal mediates and, if needed, arbitrates.",
     steps: [
       "Arbitration is commenced and a Neutral Tribunal is appointed from our panel.",
-      "The arbitration is stayed while the Neutral Tribunal mediates for 30 days, unless the parties extend it.",
+      "The arbitration is stayed while the Neutral Tribunal mediates for 30 days, which the parties may extend in writing by up to 30 more.",
       "A settlement is recorded as an arbitral award on agreed terms.",
       "If the dispute is not settled, the same Neutral Tribunal resumes the arbitration and renders a final, binding award.",
     ],
@@ -29,9 +30,9 @@ const PROCEDURES = [
   },
   {
     name: "Hybrid Med-Arb",
-    neutral: "A mediator first; a different neutral as arbitrator.",
+    neutral: "A mediator first; a different person as arbitrator, always.",
     steps: [
-      "A mediator appointed from our panel mediates for 30 days, unless the parties extend it.",
+      "A mediator appointed from our panel mediates for 30 days, which the parties may extend in writing by up to 30 more.",
       "A signed settlement binds the parties.",
       "If the dispute is not settled, a different neutral — never the mediator — arbitrates and renders a final, binding award.",
     ],
@@ -52,18 +53,18 @@ function HybridPage() {
         },
         {
           title: "Mediation stage",
-          description: "The arbitration is stayed while the Neutral Tribunal mediates — 30 days, unless the parties extend it in writing.",
+          description: "The arbitration is stayed while the Neutral Tribunal mediates — 30 days, which the parties may extend in writing by up to 30 more.",
         },
         {
           title: "Settlement as an award",
-          description: "A settlement is recorded as an arbitral award on agreed terms, enforceable like any award.",
+          description: "A settlement is recorded as an arbitral award on agreed terms, once all fees have been deposited.",
         },
         {
           title: "Arbitration resumes",
           description: "Whatever is not settled goes back to the same Neutral Tribunal for a final, binding award.",
         },
       ]}
-      legalBasis="Arb-Med-Arb runs as arbitral proceedings throughout, under the Arbitration and Conciliation Act, 1996: the mediation stage takes place within the arbitration under Section 30, and a settlement is recorded as an award on agreed terms. In Med-Arb, the mediation phase is followed by an arbitration under the same Act before a different neutral. Urgent interim relief is available in both, under Section 17 of the Act. Both are governed by the Adjudix Code of ADR Procedure, 2026 (Chapters XI and XI-A)."
+      legalBasis={`Arb-Med-Arb runs as arbitral proceedings throughout, under the Arbitration and Conciliation Act, 1996: the mediation stage takes place within the arbitration under Section 30, and a settlement is recorded as an award on agreed terms. ${SETTLEMENT_EFFECT} In Med-Arb, the mediation phase is followed by an arbitration under the same Act before a different neutral. Urgent interim relief is available in both, under Section 17 of the Act. Both are governed by the Adjudix Code of ADR Procedure, 2026 (Chapters XI and XI-A).`}
       extra={
         <section className="mx-auto max-w-6xl px-6 py-16">
           <h2 className="font-heading text-2xl font-semibold text-text">Our two hybrid procedures</h2>
@@ -117,8 +118,8 @@ function HybridPage() {
           answer: "Hybrid Arb-Med-Arb is our most recommended model clause and procedure. The neutral who helped the parties toward a settlement can carry the matter through to a final award, without starting again before someone new.",
         },
         {
-          question: "What if our clause asks for the same neutral in Med-Arb, or doesn't say?",
-          answer: "Under the amended Adjudix Code, a Med-Arb clause that is silent on the point uses a different neutral as arbitrator. A clause that asks for the same neutral to mediate and then arbitrate is conducted as Arb-Med-Arb.",
+          question: "Can the mediator in a Med-Arb become the arbitrator?",
+          answer: "No. In Med-Arb the mediator and the arbitrator are always different persons, even if the clause is silent. Parties who want one Neutral Tribunal to conduct both stages can agree in writing to proceed as Arb-Med-Arb.",
         },
         {
           question: "Can we get urgent interim relief?",

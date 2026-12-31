@@ -25,6 +25,7 @@ const STEPS = [
 const ENTRY_POINTS = [
   { label: "File a Dispute", href: "/odr/file" },
   { label: "Respond to a Dispute", href: "/odr/respond" },
+  { label: "Update Case Details", href: "/odr/update" },
   { label: "Ad Hoc Appointment", href: "/odr/ad-hoc" },
   { label: "Portal Login", href: "/odr/portal" },
 ];

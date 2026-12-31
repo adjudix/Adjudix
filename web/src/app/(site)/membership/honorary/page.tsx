@@ -18,6 +18,7 @@ function Page() {
       intro="Beyond stars: Special Honorary Membership is conferred by the institute on individuals whose contribution to dispute resolution stands apart. It cannot be claimed — it is earned."
       eligibility={[
         "Conferred by the institute, on the recommendation of the Advisory Council",
+        "Conferred on retired judges, designated Senior Advocates, retired civil servants and retired military officers who join the institute",
         "Recognises exceptional contribution to ADR, the judiciary, or the profession",
         "Or conferred as an honour on a dignitary",
         "Cannot be applied for",

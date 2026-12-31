@@ -24,7 +24,7 @@ function PanelPage() {
       <PageHeader
         eyebrow="Dispute Resolution"
         title="Our Professional Panel"
-        intro="Retired judges, senior advocates, lawyers, retired civil servants and armed forces officers, chartered accountants, company secretaries, engineers, architects, interior designers, and corporate officials — vetted before appointment to any case and bound by the Adjudix Code of ADR Procedure, 2026."
+        intro="Retired judges, senior advocates, international neutrals, Advocates-on-Record of the Supreme Court of India, retired civil servants and armed forces officers, lawyers, chartered accountants, company secretaries, engineers, architects, interior designers, and corporate officials — vetted before appointment to any case and bound by the Adjudix Code of ADR Procedure, 2026."
       />
 
       <section className="mx-auto max-w-6xl px-6 pt-16">
@@ -66,7 +66,7 @@ function PanelPage() {
 
       <CtaBand
         title="Apply to join our panel"
-        description="Retired judges, senior advocates, lawyers, retired civil servants and armed forces officers, chartered accountants, company secretaries, engineers, architects, interior designers, and corporate officials with relevant experience can apply."
+        description="Retired judges, senior advocates, international neutrals, Advocates-on-Record, retired civil servants and armed forces officers, lawyers, chartered accountants, company secretaries, engineers, architects, interior designers, and corporate officials with relevant experience can apply."
         primary={{ label: "Apply to the Panel", href: applyHref("panel") }}
         secondary={{ label: "Handbook for Panel Neutrals", href: "/dispute-resolution/rules/neutrals-handbook" }}
       />

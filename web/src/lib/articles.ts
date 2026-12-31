@@ -129,7 +129,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Section 30 — settlement within arbitration",
         paragraphs: [
-          "A tribunal may encourage settlement and, with the parties' agreement, use mediation, conciliation, or other procedures at any time. A settlement reached this way can be recorded as an arbitral award on agreed terms, with the same status and effect as any other award. Section 30 is the statutory footing for hybrid processes such as Med-Arb.",
+          "A tribunal may encourage settlement and, with the parties' agreement, use mediation, conciliation, or other procedures at any time. A settlement reached this way can be recorded as an arbitral award on agreed terms. It has effect under whichever of the following provisions is in force and applicable on the date of settlement: Sections 30, 36, 73 and 74 of the Arbitration and Conciliation Act, 1996, and Section 27 of the Mediation Act, 2023. Section 30 is the statutory footing for hybrid processes such as Med-Arb.",
         ],
       },
       {
@@ -156,7 +156,7 @@ export const ARTICLES: Article[] = [
     sections: [
       {
         paragraphs: [
-          "Most disputes end in a settlement. The trouble is that parties often walk into a process that cannot produce one — or into a mediation that, if it fails, leaves them starting again in court. The hybrid model of dispute resolution solves both problems. It begins with mediation and, if settlement is not reached, converts into arbitration that ends in a binding award. Settlement is attempted first; a final outcome is assured either way.",
+          "Most disputes end in a settlement. The trouble is that parties often walk into a process that cannot produce one — or into a mediation that, if it fails, leaves them starting again in court. The hybrid model of dispute resolution solves both problems. It makes a genuine attempt at mediation and, if settlement is not reached, ends in arbitration and a binding award. Settlement is attempted first; a final outcome is assured either way.",
         ],
       },
       {
@@ -165,8 +165,8 @@ export const ARTICLES: Article[] = [
         points: [
           "Agreement — the parties opt into the hybrid procedure in their contract or after the dispute arises.",
           "Mediation phase — a mediator from the Adjudix panel works with the parties, jointly and in private sessions, to find terms both can accept.",
-          "Settlement — if the parties settle, the terms are recorded as a consent award, with the same status and effect as an arbitral award.",
-          "Conversion — if mediation does not succeed within the agreed period, the matter moves to the arbitration phase under the Adjudix Code of ADR Procedure.",
+          "Settlement — if the parties settle, the terms are recorded, with their consent, as a settlement agreement or an award on agreed terms.",
+          "Conversion — if mediation does not succeed within the agreed period, the matter goes to arbitration under the Adjudix Code of ADR Procedure: before the same Neutral Tribunal in Arb-Med-Arb, and before a different person in Med-Arb.",
           "Award — the tribunal decides the outstanding issues and makes a final, enforceable award.",
         ],
       },
@@ -178,7 +178,7 @@ export const ARTICLES: Article[] = [
         points: [
           "Hybrid Arb-Med-Arb (our most recommended) — the proceedings begin as an arbitration before a Neutral Tribunal, are stayed while the same Neutral Tribunal mediates, and resume before it for a final award if mediation fails. It is quicker and cheaper, because no one has to learn the case afresh; private sessions need everyone's consent, and anything material learnt in them is disclosed before the arbitration resumes.",
           "Hybrid Med-Arb — mediation first, and if it fails, a different neutral conducts the arbitration; the mediator never arbitrates, and nothing said in mediation goes to the arbitrator. It suits parties who want to speak with complete freedom in mediation.",
-          "A silent clause — where a Med-Arb clause does not say whether the mediator may arbitrate, the arbitrator is a different neutral. A clause that asks for the same neutral to mediate and then arbitrate is conducted as Arb-Med-Arb.",
+          "A silent clause — in Med-Arb the mediator and the arbitrator are always different persons, even if the clause does not say so. Parties who want one Neutral Tribunal for both stages can agree in writing to proceed as Arb-Med-Arb.",
         ],
       },
       {
@@ -200,14 +200,14 @@ export const ARTICLES: Article[] = [
       {
         heading: "Choosing the neutrals",
         paragraphs: [
-          "The success of a hybrid process depends heavily on who conducts each phase. A good mediator is patient, curious, and skilled at helping parties see their real interests; a good arbitrator is rigorous, decisive, and careful about procedure. Some professionals do both well, but the roles are different. At Adjudix, the parties may choose the mediator and the arbitrator separately from the Professional Panel, or ask the Secretariat to propose names suited to the subject matter — an engineer for a construction dispute, a chartered accountant for an accounts dispute.",
-          "The time allowed for the mediation phase is agreed at the outset, typically between two and six weeks. A fixed window keeps everyone focused: the parties know that if they do not settle, a binding decision will follow, which is often the strongest incentive to settle of all.",
+          "The success of a hybrid process depends heavily on who conducts each phase. A good mediator is patient, curious, and skilled at helping parties see their real interests; a good arbitrator is rigorous, decisive, and careful about procedure. Some professionals do both well, but the roles are different. In Med-Arb, where they are always different persons, the parties may choose the mediator and the arbitrator separately from the Professional Panel, or ask the Secretariat to propose names suited to the subject matter — an engineer for a construction dispute, a chartered accountant for an accounts dispute.",
+          "The mediation phase lasts 30 days, which the parties may extend in writing by up to 30 more. A fixed window keeps everyone focused: the parties know that if they do not settle, a binding decision will follow, which is often the strongest incentive to settle of all.",
         ],
       },
       {
         heading: "What it costs",
         paragraphs: [
-          "Because many hybrid matters settle in the mediation phase, the overall cost is frequently lower than a full arbitration. Where the case does convert, the work done in mediation — narrowing the issues, agreeing facts, exchanging documents — usually shortens the arbitration that follows. Fees for each phase are set out in the Adjudix fee schedule, so parties can plan for both outcomes.",
+          "Arb-Med-Arb costs 120% of the arbitration fee in all, paid in stages. In Med-Arb each stage is charged separately, because the mediator and the arbitrator are different persons: the mediation fee first, and the full arbitration fee only if the matter does not settle. The work done in mediation — narrowing the issues, agreeing facts, exchanging documents — is rarely wasted if the arbitration follows. The fees for both are set out in the Adjudix Schedule of Fees, so parties can plan for both outcomes.",
         ],
       },
       {
@@ -243,8 +243,8 @@ export const ARTICLES: Article[] = [
             title: "Mediation phase (Arb-Med-Arb, Med-Arb and mediation)",
             detail: "Joint and private sessions within an agreed window to find terms both parties can accept.",
             branches: [
-              { title: "Settled", detail: "Terms are recorded as a settlement agreement or a consent award, binding and enforceable." },
-              { title: "Not settled", detail: "In Arb-Med-Arb the same Neutral Tribunal resumes the arbitration; in Med-Arb a different neutral arbitrates." },
+              { title: "Settled", detail: "Terms are recorded, with the consent of the parties, as a settlement agreement or an award on agreed terms." },
+              { title: "Not settled", detail: "In Arb-Med-Arb the same Neutral Tribunal resumes the arbitration; in Med-Arb a different person arbitrates." },
             ],
           },
           { title: "Arbitration", detail: "Pleadings, case management, evidence, and hearings — online, offline, or hybrid — under the Adjudix Code of ADR Procedure." },
@@ -281,7 +281,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Time limits",
         paragraphs: [
-          "A mediation under the Act must be completed within 120 days from the date the parties first appear before the mediator. The parties may extend this by consent for a further period of up to 60 days. The fixed window keeps mediation from becoming a delaying tactic.",
+          "A mediation under the Act must be completed within 120 days from the date the parties first appear before the mediator. The parties may extend this by consent for a further period of up to 60 days. A mediation at Adjudix is shorter: 30 days, which the parties may extend in writing by up to 30 more. The fixed window keeps mediation from becoming a delaying tactic.",
         ],
       },
       {
@@ -293,7 +293,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "The mediated settlement agreement",
         paragraphs: [
-          "If the parties settle, they sign a mediated settlement agreement, which the mediator authenticates. Under the Act it is final and binding on the parties, and it can be enforced in the same manner as a judgment or decree of a court.",
+          "If the parties settle, they sign a mediated settlement agreement, which the mediator authenticates. It has effect under whichever of the following provisions is in force and applicable on the date of settlement: Sections 30, 36, 73 and 74 of the Arbitration and Conciliation Act, 1996, and Section 27 of the Mediation Act, 2023.",
           "A challenge is allowed only on narrow grounds — fraud, corruption, impersonation, or that the dispute was not fit for mediation — and must be brought within a limited period after the settlement is received.",
         ],
       },
@@ -665,7 +665,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "How it relates to the statutory Lok Adalat",
         paragraphs: [
-          "Statutory Lok Adalats are organised by the Legal Services Authorities under the Legal Services Authorities Act, 1987, and their awards are deemed decrees of a civil court. The Adjudix Lok Adalat is not a statutory Lok Adalat. It borrows the spirit of the institution — a single sitting, a conciliatory approach, and a focus on settlement — and applies it within a private ADR proceeding. A settlement reached on the day is recorded as a settlement agreement under the conciliation provisions of the Arbitration and Conciliation Act, 1996, or, within an arbitration, as an award on agreed terms, so it carries full legal force.",
+          "Statutory Lok Adalats are organised by the Legal Services Authorities under the Legal Services Authorities Act, 1987, and their awards are deemed decrees of a civil court. The Adjudix Lok Adalat is not a statutory Lok Adalat. It borrows the spirit of the institution — a single sitting, a conciliatory approach, and a focus on settlement — and applies it within a private ADR proceeding. A settlement reached on the day is recorded, with the consent of the parties, as a settlement agreement or an award on agreed terms. It has effect under whichever of the following provisions is in force and applicable on the date of settlement: Sections 30, 36, 73 and 74 of the Arbitration and Conciliation Act, 1996, and Section 27 of the Mediation Act, 2023.",
         ],
       },
       {

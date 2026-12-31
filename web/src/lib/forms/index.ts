@@ -2,7 +2,7 @@ import "server-only";
 import { APPLY_FORMS, type ApplyForm } from "@/lib/apply-forms";
 import { getContent, listPublishedKeys } from "@/lib/content/store";
 import { CLOSED_DEFAULTS, type FormConfig } from "@/lib/forms/config";
-import { ODR_FILING, ODR_RESPONSE } from "@/lib/odr-forms";
+import { ODR_FILING, ODR_RESPONSE, ODR_UPDATE } from "@/lib/odr-forms";
 
 // Every form on the site, as published from the console — or, until a form
 // is first published there, as written in code (lib/apply-forms, lib/odr-forms).
@@ -17,11 +17,11 @@ const withDefaults = (form: ApplyForm): FormConfig => ({
 });
 
 export const FORM_DEFAULTS: Record<string, FormConfig> = Object.fromEntries(
-  [...Object.values(APPLY_FORMS), ODR_FILING, ODR_RESPONSE].map((form) => [form.slug, withDefaults(form)]),
+  [...Object.values(APPLY_FORMS), ODR_FILING, ODR_RESPONSE, ODR_UPDATE].map((form) => [form.slug, withDefaults(form)]),
 );
 
 /** Forms opened at /apply/<slug>; the ODR forms have pages of their own. */
-export const PAGE_FORMS = new Set(["odr-file", "odr-respond"]);
+export const PAGE_FORMS = new Set(["odr-file", "odr-respond", "odr-update"]);
 
 export async function getForm(slug: string): Promise<FormConfig | undefined> {
   const fallback = FORM_DEFAULTS[slug];

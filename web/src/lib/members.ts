@@ -38,14 +38,17 @@ export const PROFESSIONS: { id: Profession; numeral: string; title: string; desc
   { id: "corporate", numeral: "V", title: "Corporate Officials", description: "Senior corporate officials for commercial, management, and workplace disputes." },
 ];
 
-// The streams our Professional Panel is drawn from (client, 7 Dec 2026).
+// The streams our Professional Panel is drawn from, in the client's order
+// (7 and 24 Dec 2026).
 // Names are kept confidential; the page lists only these categories.
 export const PANEL_CATEGORIES: { title: string; description: string }[] = [
   { title: "Retired Judges", description: "Retired Hon'ble Judges of the Supreme Court and High Courts, and retired Learned Judges of the Subordinate Courts." },
   { title: "Designated Senior Advocates", description: "Senior Advocates designated by the Hon'ble Supreme Court and the Hon'ble High Courts." },
-  { title: "Lawyers", description: "Advocates of the Supreme Court and High Courts, government counsel, and corporate lawyers." },
+  { title: "International Neutrals", description: "Arbitrators, mediators, and conciliators from jurisdictions around the world, for cross-border disputes." },
+  { title: "Advocates-on-Record, Supreme Court of India", description: "Advocates entitled to act and file for parties before the Hon'ble Supreme Court of India." },
   { title: "Retired Senior Civil Servants", description: "Retired senior officers of the civil services, for public-sector, regulatory, and administrative disputes." },
   { title: "Retired Senior Armed Forces Officers", description: "Retired senior officers of the Army, Navy, and Air Force." },
+  { title: "Lawyers", description: "Advocates of the Supreme Court and High Courts, government counsel, and corporate lawyers." },
   { title: "Chartered Accountants", description: "For financial, accounting, audit, and tax-related disputes." },
   { title: "Company Secretaries", description: "For corporate governance, compliance, and shareholder disputes." },
   { title: "Civil Engineers", description: "For construction, infrastructure, and project disputes." },
@@ -71,20 +74,26 @@ export const IDENTITY_NOTE = {
 };
 
 export const MEMBERS: Member[] = [
-  // Only these five are Honorary, in this panel order, with the numbers the
-  // client fixed (Oct 2026); everyone else Honorary before became a Fellow.
+  // Honorary: the client's fixed numbers (Oct 2026), and since 31 Dec 2026
+  // every retired judge, designated Senior Advocate, and retired civil servant
+  // or military officer. Everyone else joins as a Fellow or below.
   { name: "Mr. Brijesh Tiwari", credentials: "M.A., LL.B.", tier: "honorary", profession: "lawyers", panel: true, code: "H-001/26" },
   { name: "Mr. Sudeep Bhargava", credentials: "Deputy Advocate General, State of M.P.", tier: "honorary", profession: "lawyers", panel: true, code: "H-003/26" },
   { name: "Mr. Rajwardhan Gawde", credentials: "Government Advocate, State of M.P.", tier: "honorary", profession: "lawyers", panel: true, code: "H-002/26" },
   { name: "Mr. Bhavesh Tiwari", credentials: "B.B.A. LL.B. (Hons.); LL.M. (Constitutional Law); Diploma in Psychology; Certification in Arbitration", tier: "honorary", profession: "lawyers", panel: true, code: "H-004/26" },
   { name: "Mr. Shantanu Sharma", credentials: "Advocate on Record, Supreme Court", tier: "honorary", profession: "lawyers", panel: true, code: "H-005/26" },
+  { name: "Mr. Rakesh Singh Bhadoria", credentials: "Member of the State Bar Council of M.P. and President of the Young Advocates Welfare Association", tier: "honorary", profession: "lawyers", panel: true, code: "H-006/26" },
+  // Designated Senior Advocates, added by the client on 24 and 31 Dec 2026.
+  { name: "Mr. Surya Narayan Singh", credentials: "Senior Advocate designated by the Hon'ble High Court of Himachal Pradesh", tier: "honorary", profession: "lawyers", code: "H-007/26" },
+  { name: "Mr. Ajay Bagadia", credentials: "Senior Advocate designated by the Hon'ble High Court of Madhya Pradesh", tier: "honorary", profession: "lawyers", code: "H-008/26" },
+  { name: "Mr. Ravindra Singh Chhabra", credentials: "Senior Advocate designated by the Hon'ble High Court of Madhya Pradesh", tier: "honorary", profession: "lawyers", code: "H-009/26" },
   { name: "Mrs. Deeksha Gaur", credentials: "Supreme Court Advocate", tier: "fellow", profession: "lawyers", panel: true },
   { name: "Mr. Pankaj Giri Goswami", credentials: "High Court Advocate", tier: "fellow", profession: "lawyers", panel: true },
-  { name: "Mr. Narayan Tiwari", credentials: "High Court Advocate", tier: "fellow", profession: "lawyers", panel: true },
   { name: "Mr. Kunjan Mittal", credentials: "High Court Advocate", tier: "fellow", profession: "lawyers", panel: true },
+  { name: "Mrs. Nishtha Tiwari", credentials: "Corporate Lawyer", tier: "fellow", profession: "lawyers", panel: true },
+  { name: "Mr. Narayan Tiwari", credentials: "High Court Advocate", tier: "fellow", profession: "lawyers", panel: true },
   // Fellows numbered after those already on the register.
   { name: "Mrs. Yogita Goswami", credentials: "Interior Designer", tier: "fellow", profession: "architects", panel: true },
-  { name: "Mrs. Nishtha Tiwari", credentials: "Corporate Lawyer", tier: "fellow", profession: "lawyers", panel: true },
   { name: "Mr. Ankit Sharma", credentials: "Chartered Accountant", tier: "fellow", profession: "ca-cs", panel: true },
   { name: "Mr. Kushagra Goyal", credentials: "Chartered Accountant", tier: "fellow", profession: "ca-cs", panel: true },
   { name: "Mr. Naman Maheshwari", credentials: "Civil Engineer", tier: "fellow", profession: "engineers", panel: true },
@@ -94,7 +103,11 @@ export const MEMBERS: Member[] = [
   { name: "Mrs. Mamta Sharma", credentials: "Architect", tier: "fellow", profession: "architects", panel: true },
   // Fellows added by the client on 7 Dec 2026.
   { name: "Mr. Anuj Sharma", credentials: "Corporate Official", tier: "fellow", profession: "corporate", panel: true },
-  { name: "Ms. Diksha Bhatt", credentials: "Corporate Official", tier: "fellow", profession: "corporate", panel: true },
+  { name: "Mrs. Diksha Bhatt", credentials: "Corporate Official", tier: "fellow", profession: "corporate", panel: true },
+  // Added on 24 Dec 2026. The client's note also names a Ms. Neha Rai
+  // (Advocate-on-Record) as not finalised: add only once confirmed.
+  { name: "Mr. Arjun Harkauli", credentials: "Advocate-on-Record, Supreme Court of India", tier: "fellow", profession: "lawyers" },
+  { name: "Mr. Yugal Kishor Prasad", credentials: "Supreme Court Advocate", tier: "fellow", profession: "lawyers" },
   { name: "Ms. Kavita Sharma", credentials: "High Court Advocate", tier: "associate", profession: "lawyers" },
   { name: "Mr. Abhishek Mantri", credentials: "High Court Advocate", tier: "associate", profession: "lawyers" },
   { name: "Mr. Aditya Bharti", credentials: "High Court Advocate", tier: "associate", profession: "lawyers" },

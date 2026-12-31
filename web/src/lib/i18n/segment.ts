@@ -17,7 +17,7 @@ const INLINE = new Set([
   "Q", "S", "SAMP", "SMALL", "SPAN", "STRONG", "SUB", "SUP", "TIME", "U", "VAR",
 ]);
 // Inside a run these contribute no text and don't break it up.
-const VOID = new Set(["BR", "WBR", "IMG", "SVG", "svg", "PICTURE", "VIDEO", "INPUT", "SELECT"]);
+const VOID = new Set(["BR", "WBR", "IMG", "SVG", "svg", "PICTURE", "VIDEO", "INPUT"]);
 const SKIP = new Set([
   "SCRIPT", "STYLE", "NOSCRIPT", "TEMPLATE", "TEXTAREA", "CODE", "PRE", "SVG", "svg", "MATH", "IFRAME", "CANVAS",
 ]);

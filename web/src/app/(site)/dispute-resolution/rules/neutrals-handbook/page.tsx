@@ -1,3 +1,4 @@
+import { EnglishVersion } from "@/components/i18n/english-version";
 import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import Link from "next/link";
 import { PageHeader } from "@/components/layout/page-header";
@@ -50,6 +51,7 @@ function NeutralsHandbookPage() {
         >
           Download the Handbook (.docx)
         </a>
+        <EnglishVersion href="/handbooks/handbook-for-panel-neutrals.docx" className="ml-5 text-primary-ink" />
 
         <div className="mt-12 flex flex-col gap-12">
           {HANDBOOK.sections.map((section, i) => (

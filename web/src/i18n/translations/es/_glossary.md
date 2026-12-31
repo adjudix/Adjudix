@@ -77,3 +77,13 @@ Register: neutral international Spanish, formal, "usted". Spanish punctuation: o
 | apprenticeship / internship | aprendizaje / prácticas |
 | small cause | causas de menor cuantía |
 | Indian statutes | official English title kept (e.g. Arbitration and Conciliation Act, {0}) |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | Tribunal Neutral |
+| award on agreed terms | laudo en los términos convenidos |
+| Schedule of Fees | Tabla de honorarios |
+| case valuation | valoración del caso |
+| sitting (Lok Adalat) | sesión |

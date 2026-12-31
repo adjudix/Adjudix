@@ -28,8 +28,8 @@ const SPECTRUM = [
     description: "A neutral mediator facilitates dialogue; the parties themselves reach the outcome.",
   },
   {
-    title: "Lok Adalat",
-    description: "A statutory forum for compromise settlement, with the force of a civil court decree.",
+    title: "Adjudix Lok Adalat",
+    description: "A private, one-day settlement sitting before a separate conciliator.",
   },
   {
     title: "Arbitration",
@@ -50,14 +50,14 @@ const SPECTRUM_EXTRA = [
   },
   {
     title: "Hybrid Arb-Med-Arb & Med-Arb",
-    description: "Settlement first, a binding award assured — Arb-Med-Arb (our most recommended) keeps the same neutral; Med-Arb moves to a different one.",
+    description: "Settlement first, a binding award assured — Arb-Med-Arb (our most recommended) keeps one Neutral Tribunal; Med-Arb always moves to a different person.",
   },
 ];
 
 const MECHANISMS = [
   {
     title: "Hybrid ADR Mechanism",
-    description: "Our flagship: mediation first, with an automatic fallback to binding arbitration if it doesn't settle.",
+    description: "Our flagship: a genuine attempt to settle, with a binding award assured if the parties cannot.",
     href: "/dispute-resolution/hybrid",
   },
   {
@@ -76,8 +76,8 @@ const MECHANISMS = [
     href: "/dispute-resolution/conciliation",
   },
   {
-    title: "Lok Adalat",
-    description: "A statutory compromise forum for eligible matters, with decree-equivalent force.",
+    title: "Adjudix Lok Adalat",
+    description: "A confidential, one-day settlement sitting before a separate conciliator, at any stage or on its own.",
     href: "/dispute-resolution/lok-adalat",
   },
   {

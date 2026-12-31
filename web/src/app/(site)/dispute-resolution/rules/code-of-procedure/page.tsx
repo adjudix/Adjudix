@@ -1,5 +1,6 @@
 import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import { PageHeader } from "@/components/layout/page-header";
+import { EnglishVersion } from "@/components/i18n/english-version";
 import Link from "next/link";
 import { CtaBand } from "@/components/layout/cta-band";
 import { getCodeEditions } from "@/lib/content/data";
@@ -81,6 +82,7 @@ async function CodeOfProcedurePage() {
           <a href={CURRENT.pdf} download className={buttonVariants({ variant: "secondary", size: "lg" })}>
             Download PDF
           </a>
+          <EnglishVersion href={CURRENT.pdf} className="self-center text-primary-ink" />
         </div>
       </section>
 
@@ -105,6 +107,7 @@ async function CodeOfProcedurePage() {
                     <a href={version.pdf} download className="hover:underline">
                       Download PDF
                     </a>
+                    <EnglishVersion href={version.pdf} />
                   </div>
                 </div>
               </li>

@@ -59,3 +59,13 @@ Register: formal, "Sie". German quotation marks „…“. Gender: generic mascu
 | case management | Verfahrensleitung |
 | query / enquiry | Anfrage |
 | Admin console | Verwaltungskonsole |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | Neutrales Schiedsgericht |
+| award on agreed terms | Schiedsspruch mit vereinbartem Wortlaut |
+| Schedule of Fees | Gebührenordnung |
+| case valuation | Verfahrenswert |
+| sitting (Lok Adalat) | Sitzung |

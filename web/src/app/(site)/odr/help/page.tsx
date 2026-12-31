@@ -23,7 +23,7 @@ const FAQS = [
   },
   {
     question: "How much will my case cost?",
-    answer: "Use the Rules & Fees Calculator for an indicative administrative fee before you file.",
+    answer: "Use the Rules & Fees Calculator before you file. It shows the filing fee, the neutral's fee, the administrative fee and tax for each mechanism, and what is due at each stage.",
   },
   {
     question: "What if I just need an arbitrator appointed for a process I'm already running?",

@@ -310,8 +310,8 @@ const FORMS: ApplyForm[] = [
       { title: "The sitting", fields: ["mode", "attachments"] },
       { title: "Your details", fields: ["name", "organization", "email", "phone"] },
     ],
-    title: "Check Lok Adalat eligibility",
-    intro: "Lok Adalat suits disputes the parties are willing to settle. Tell us about yours and we will confirm whether it can be listed for a sitting.",
+    title: "Convene an Adjudix Lok Adalat",
+    intro: "The Adjudix Lok Adalat suits disputes the parties are willing to settle. Tell us about yours and we will confirm whether it can be listed for a sitting.",
     section: SECTIONS.disputes,
     fields: [
       practiceArea(),
@@ -330,9 +330,9 @@ const FORMS: ApplyForm[] = [
     messageLabel: "Briefly describe the dispute",
     messageRequired: true,
     attachmentsLabel: "Supporting documents (optional)",
-    submitLabel: "Check Eligibility",
+    submitLabel: "Request a Sitting",
     successTitle: "Request received",
-    successBody: "Thank you — we will review the details and let you know whether the matter can be listed for a Lok Adalat sitting.",
+    successBody: "Thank you — we will review the details and let you know whether the matter can be listed for an Adjudix Lok Adalat sitting.",
   },
   {
     slug: "implementation",

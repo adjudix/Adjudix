@@ -35,6 +35,7 @@ const filing = {
   claimant: "A. Party",
   respondent: "B. Party",
   name: "A. Party",
+  declaration: "Yes",
 };
 
 describe("POST /api/enquiry", () => {
@@ -94,6 +95,12 @@ describe("POST /api/enquiry", () => {
     const response = await submit({ ...filing, claimant: "", phone: "9876543210" });
     expect(response.status).toBe(400);
     expect((await response.json()).error).toContain("Claimant");
+  });
+
+  it("needs the declaration ticked, and keeps the fee calculator's details", async () => {
+    expect((await submit({ ...filing, declaration: "", phone: "9876543210" })).status).toBe(400);
+    await submit({ ...filing, phone: "9876543210", feeDetails: "Mechanism: Arb-Med-Arb" });
+    expect(send.mock.calls[0][0].text).toContain("Mechanism: Arb-Med-Arb");
   });
 
   it("rejects a choice the form doesn't offer", async () => {

@@ -54,3 +54,13 @@ Register: formal, "vous". French punctuation: « » with non-breaking spaces; sp
 | Med-Arb / Arb-Med | kept |
 | study material | ressources pédagogiques |
 | case management | gestion des affaires |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | Tribunal neutre |
+| award on agreed terms | sentence d'accord parties |
+| Schedule of Fees | Barème des frais |
+| case valuation | valeur de l'affaire |
+| sitting (Lok Adalat) | séance |

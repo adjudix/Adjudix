@@ -81,3 +81,13 @@ Statute glosses:
 - Information Technology Act (सूचना प्रौद्योगिकी अधिनियम)
 - Insolvency and Bankruptcy Code (दिवाला और शोधन अक्षमता संहिता)
 - Companies Act (कंपनी अधिनियम)
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | तटस्थ अधिकरण |
+| award on agreed terms | सहमत शर्तों पर पंचाट |
+| Schedule of Fees | शुल्क अनुसूची |
+| case valuation | मामले का मूल्यांकन |
+| sitting (Lok Adalat) | बैठक |

@@ -68,7 +68,7 @@ function ArbitrationPage() {
         },
         {
           question: "How are fees calculated?",
-          answer: "The platform's administrative fee is a tiered percentage of the amount in dispute — see the Rules & Fees Calculator for an example estimate. Arbitrator fees are separate.",
+          answer: "The arbitration fee is the arbitrator's fee plus the administrative fee, each worked out on the exact amount in dispute, with a filing fee charged once. It is paid in four stages. The Rules & Fees Calculator shows the figures for your claim, and for matters that cannot be calculated in money.",
         },
       ]}
     />

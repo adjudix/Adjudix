@@ -7,7 +7,7 @@ import { CLOSED_DEFAULTS, type FormConfig } from "@/lib/forms/config";
 
 export const BUILT_IN_FIELDS = ["name", "organization", "email", "phone", "message", "attachments"] as const;
 const RESERVED = new Set<string>([...BUILT_IN_FIELDS, "website", "_form", "_formKey", "_labels", "captcha", "captchaToken"]);
-const FIELD_TYPES = new Set(["text", "email", "tel", "textarea", "select", "file", "date", "month", "url"]);
+const FIELD_TYPES = new Set(["text", "email", "tel", "textarea", "select", "file", "date", "month", "url", "checkbox"]);
 const DISPLAYS = new Set(["pills", "cards", "cards-large", "select", "tiles"]);
 const KINDS = new Set<FormKind>(["filing", "application", "registration", "enquiry", "subscribe"]);
 export const NAME_PATTERN = /^[a-zA-Z][a-zA-Z0-9_-]{0,47}$/;

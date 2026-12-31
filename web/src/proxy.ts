@@ -50,5 +50,5 @@ function withLocale(request: NextRequest, response: NextResponse) {
 
 export const config = {
   // Everything but static files and image optimisation.
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\.(?:png|jpg|jpeg|webp|svg|ico|mp4|pdf|glb|woff2?)$).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\.(?:png|jpg|jpeg|webp|svg|ico|mp4|pdf|docx|glb|woff2?)$).*)"],
 };

@@ -28,7 +28,7 @@ describe("duplicateCodes", () => {
 });
 
 describe("the register", () => {
-  it("has the five Honorary members with the client's numbers, and no clashes", async () => {
+  it("has the Honorary members with the client's numbers, and no clashes", async () => {
     const { MEMBERS, duplicateCodes } = await import("@/lib/members");
     const codes = membershipCodes(MEMBERS);
     const honorary = MEMBERS.filter((m) => m.tier === "honorary").map((m) => [m.name, codes.get(m)]);
@@ -38,7 +38,13 @@ describe("the register", () => {
       ["Mr. Rajwardhan Gawde", "H-002/26"],
       ["Mr. Bhavesh Tiwari", "H-004/26"],
       ["Mr. Shantanu Sharma", "H-005/26"],
+      ["Mr. Rakesh Singh Bhadoria", "H-006/26"],
+      ["Mr. Surya Narayan Singh", "H-007/26"],
+      ["Mr. Ajay Bagadia", "H-008/26"],
+      ["Mr. Ravindra Singh Chhabra", "H-009/26"],
     ]);
+    // Every designated Senior Advocate is an Honorary Member (client, 31 Dec 2026).
+    expect(MEMBERS.filter((m) => /^Senior Advocate/.test(m.credentials) && m.tier !== "honorary")).toEqual([]);
     expect(duplicateCodes(MEMBERS)).toEqual([]);
   });
 });

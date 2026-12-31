@@ -31,7 +31,7 @@ import { cn } from "@/lib/utils";
 export interface QueryField {
   name: string;
   label: string;
-  type?: "text" | "email" | "tel" | "textarea" | "select" | "file" | "date" | "month" | "url";
+  type?: "text" | "email" | "tel" | "textarea" | "select" | "file" | "date" | "month" | "url" | "checkbox";
   required?: boolean;
   placeholder?: string;
   // Takes half the row from small screens up, so short fields sit in pairs.
@@ -125,6 +125,7 @@ function validate(field: QueryField, raw: FormDataEntryValue | null): string | u
   const value = typeof raw === "string" ? raw.trim() : "";
   if (!value) {
     if (!field.required) return undefined;
+    if (field.type === "checkbox") return "Please tick this to continue.";
     return isChoice(field) ? "Choose one of the options." : "This field is required.";
   }
   if (field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
@@ -514,6 +515,29 @@ export function QueryForm({
       );
     }
 
+    // A statement to agree to; submits "Yes" when ticked.
+    if (field.type === "checkbox") {
+      return (
+        <div key={field.name} className="sm:col-span-2">
+          <label htmlFor={fieldId} className="flex items-start gap-3 text-left font-body text-sm text-foreground">
+            <input
+              id={fieldId}
+              name={field.name}
+              type="checkbox"
+              value="Yes"
+              required={field.required}
+              aria-invalid={!!error}
+              aria-describedby={errorId}
+              onChange={() => clearError(field.name)}
+              className="mt-0.5 size-4 shrink-0 accent-primary"
+            />
+            {field.label}
+          </label>
+          <FieldError id={errorId} message={error} />
+        </div>
+      );
+    }
+
     const isContact = contact === "either" && (field.name === "email" || field.name === "phone");
     const describedBy = [errorId, isContact ? contactHintId : ""].filter(Boolean).join(" ");
     return (
@@ -560,7 +584,10 @@ export function QueryForm({
   );
 
   const submitButton = (className?: string) => (
+    // Its own key: reusing the "Review" button here would turn it into a submit
+    // button mid-click, and that same click would send the form unreviewed.
     <Button
+      key="submit"
       type="submit"
       variant={tone === "urgent" ? "ember" : "primary"}
       size="lg"
@@ -667,7 +694,7 @@ export function QueryForm({
             </span>
           )}
           {step < reviewStep ? (
-            <Button type="button" variant="primary" size="lg" className="h-12 px-6 text-[0.95rem]" onClick={advance}>
+            <Button key="advance" type="button" variant="primary" size="lg" className="h-12 px-6 text-[0.95rem]" onClick={advance}>
               {step === reviewStep - 1 ? "Review" : "Continue"}
               <ArrowRight className="size-4" aria-hidden="true" />
             </Button>

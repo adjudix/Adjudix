@@ -66,6 +66,7 @@ export const PAGE_LOADERS: Record<string, () => Promise<unknown>> = {
   "/odr/portal": () => import("@/app/(site)/odr/portal/page"),
   "/odr/respond": () => import("@/app/(site)/odr/respond/page"),
   "/odr/security": () => import("@/app/(site)/odr/security/page"),
+  "/odr/update": () => import("@/app/(site)/odr/update/page"),
   "/panel": () => import("@/app/(site)/panel/page"),
   "/partners": () => import("@/app/(site)/partners/page"),
   "/partners/corporate": () => import("@/app/(site)/partners/corporate/page"),

@@ -51,7 +51,7 @@ const DOCS = [
   },
   {
     title: "Rules & Fees Calculator",
-    description: "An indicative estimate of the administrative fee for your case.",
+    description: "The Schedule of Fees for every mechanism, with payment stages and a calculator for each.",
     href: "/dispute-resolution/fees",
   },
 ];

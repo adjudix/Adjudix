@@ -46,7 +46,8 @@ for (const locale of LOCALES) {
       (broken.length ? `, ${broken.length} with broken tags` : ""),
   );
   for (const key of broken.slice(0, 5)) console.log(`   broken: ${key.slice(0, 90)}`);
-  problems += broken.length;
+  // Every string ships in every language, so a missing one is a failure too.
+  problems += broken.length + missing.length;
   if (!reportOnly) writeFileSync(path.join(PUBLIC, `${locale.code}.json`), JSON.stringify(dictionary));
 }
 if (reportOnly && problems) process.exit(1);

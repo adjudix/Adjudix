@@ -127,9 +127,9 @@ async function ModelClausesPage() {
               {clause.slug === "hybrid-med-arb" && (
                 <p className="mt-4 rounded-md bg-primary/10 px-4 py-3 text-left font-body text-sm text-text">
                   <strong className="font-semibold">Med-Arb always uses a different neutral</strong> for
-                  the arbitration. If a Med-Arb clause is silent on the point, the arbitrator is a
-                  different neutral; if the parties want the same neutral to mediate and then
-                  arbitrate, the proceedings run as Arb-Med-Arb. See Chapters XI and XI-A of the{" "}
+                  the arbitration: the mediator and the arbitrator are always different persons, even if
+                  the clause is silent. Parties who want one Neutral Tribunal for both stages can
+                  agree in writing to proceed as Arb-Med-Arb. See Chapters XI and XI-A of the{" "}
                   <Link href="/dispute-resolution/rules/code-of-procedure" className="font-medium text-primary-ink hover:underline">
                     Adjudix Code of ADR Procedure
                   </Link>

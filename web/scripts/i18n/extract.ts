@@ -16,6 +16,7 @@ import { collectAttributes, collectUnits, plainKey } from "../../src/lib/i18n/se
 const ROOT = path.join(process.cwd(), ".next/server/app");
 const OUT = path.join(process.cwd(), "src/i18n/source");
 const CLIENT = path.join(process.cwd(), "src/i18n/client-strings.json");
+const DOCUMENTS = path.join(process.cwd(), "src/i18n/document-strings.json");
 const PART_WORDS = 3500;
 
 function htmlFiles(dir: string): string[] {
@@ -62,7 +63,8 @@ async function main() {
     for (const page of new Set(pages)) {
       if (seen.has(page)) continue;
       const response = await fetch(server + page, { headers: { cookie: "adx-lang=en" } });
-      if (!response.ok) continue;
+      // The sitemap also lists downloads (.docx), which aren't pages.
+      if (!response.ok || !response.headers.get("content-type")?.includes("text/html")) continue;
       addPage(await response.text(), page);
       fetched++;
     }
@@ -70,6 +72,11 @@ async function main() {
 
   if (existsSync(CLIENT)) {
     for (const key of JSON.parse(readFileSync(CLIENT, "utf8")) as string[]) add(key, "(browser)");
+  }
+
+  // The text of the downloads, written by scripts/i18n/documents.py.
+  if (existsSync(DOCUMENTS)) {
+    for (const text of JSON.parse(readFileSync(DOCUMENTS, "utf8")) as string[]) add(plainKey(text).key, "(download)");
   }
 
   rmSync(OUT, { recursive: true, force: true });

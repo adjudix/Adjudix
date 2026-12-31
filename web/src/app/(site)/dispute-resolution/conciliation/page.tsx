@@ -1,6 +1,7 @@
 import { editableMetadata, editablePage } from "@/lib/pages/editable";
 import { MechanismPage } from "@/components/patterns/mechanism-page";
 import { pageMetadata } from "@/lib/seo";
+import { SETTLEMENT_EFFECT } from "@/lib/settlement";
 
 const metadata = pageMetadata({
   title: "Conciliation",
@@ -32,7 +33,7 @@ function ConciliationPage() {
           description: "Accepted terms are recorded in a signed settlement agreement.",
         },
       ]}
-      legalBasis="Conciliation at Adjudix is conducted under Part III of the Arbitration and Conciliation Act, 1996. A settlement agreement signed by both parties has the same status and effect as an arbitral award on agreed terms."
+      legalBasis={`Conciliation at Adjudix is conducted under Part III of the Arbitration and Conciliation Act, 1996. A settlement is recorded in a settlement agreement signed by both parties. ${SETTLEMENT_EFFECT}`}
       faqs={[
         {
           question: "How is conciliation different from mediation?",

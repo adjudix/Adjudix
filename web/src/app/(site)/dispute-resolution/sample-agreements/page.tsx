@@ -1,4 +1,5 @@
 import { editableMetadata, editablePage } from "@/lib/pages/editable";
+import { EnglishVersion } from "@/components/i18n/english-version";
 import Link from "next/link";
 import { PageHeader } from "@/components/layout/page-header";
 import { CtaBand } from "@/components/layout/cta-band";
@@ -41,6 +42,7 @@ function SampleAgreementsPage() {
                 >
                   Download (.docx)
                 </a>
+                <EnglishVersion href={agreementHref(agreement.slug)} className="ml-4 text-primary-ink" />
               </div>
             </li>
           ))}

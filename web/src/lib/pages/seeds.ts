@@ -138,7 +138,7 @@ export const HAND_SEEDS: Record<string, Seed> = {
         { title: "Negotiation", body: "The parties resolve the matter directly, with no third party involved." },
         { title: "Conciliation", body: "A neutral conciliator actively proposes terms of settlement to both sides." },
         { title: "Mediation", body: "A neutral mediator facilitates dialogue; the parties themselves reach the outcome." },
-        { title: "Lok Adalat", body: "A statutory forum for compromise settlement, with the force of a civil court decree." },
+        { title: "Adjudix Lok Adalat", body: "A private, one-day settlement sitting before a separate conciliator." },
         { title: "Arbitration", body: "A neutral arbitrator hears the case and issues a binding, enforceable award." },
       ],
       { intro: "Each mechanism trades off control and formality differently. Moving left to right, the parties give up more control over the outcome in exchange for a more decisive result.", columns: "5" },
@@ -146,16 +146,16 @@ export const HAND_SEEDS: Record<string, Seed> = {
     tiles("", [
       { title: "Emergency Arbitration", body: "Urgent interim relief from an emergency arbitrator, before a full tribunal is constituted." },
       { title: "Corporate ADR", body: "Standing dispute resolution for businesses, preserving the commercial relationship." },
-      { title: "Hybrid process of Med-Arb", body: "Mediation first, converting to binding arbitration if a settlement isn't reached." },
+      { title: "Hybrid Arb-Med-Arb & Med-Arb", body: "Arb-Med-Arb (our most recommended) keeps one Neutral Tribunal; Med-Arb always moves to a different person as arbitrator." },
     ]),
     cards(
       "Choose a mechanism",
       [
-        { title: "Hybrid ADR Mechanism", description: "Our flagship: mediation first, with an automatic fallback to binding arbitration if it doesn't settle.", href: "/dispute-resolution/hybrid" },
+        { title: "Hybrid ADR Mechanism", description: "Our flagship: a genuine attempt to settle, with a binding award assured if the parties cannot.", href: "/dispute-resolution/hybrid" },
         { title: "Arbitration", description: "Domestic and international, decided by a neutral arbitrator under the Adjudix Code of ADR Procedure.", href: "/dispute-resolution/arbitration" },
         { title: "Mediation", description: "A facilitated dialogue toward a settlement both sides actually agree to.", href: "/dispute-resolution/mediation" },
         { title: "Conciliation", description: "A more active neutral proposes settlement terms for the parties to accept or refine.", href: "/dispute-resolution/conciliation" },
-        { title: "Lok Adalat", description: "A statutory compromise forum for eligible matters, with decree-equivalent force.", href: "/dispute-resolution/lok-adalat" },
+        { title: "Adjudix Lok Adalat", description: "A confidential, one-day settlement sitting before a separate conciliator, at any stage or on its own.", href: "/dispute-resolution/lok-adalat" },
         { title: "Emergency Arbitration", description: "Urgent interim relief before a full tribunal is even constituted.", href: "/dispute-resolution/emergency" },
         { title: "Corporate ADR", description: "Standing panel access, clause drafting, and a relationship team for businesses.", href: "/dispute-resolution/corporate" },
         { title: "Implementation of ADR Orders", description: "Awards, settlements, and orders carried through to implementation, in India and globally.", href: "/implementation" },
@@ -437,6 +437,7 @@ export const HAND_SEEDS: Record<string, Seed> = {
     buttons([
       { label: "File a Dispute", href: "/odr/file" },
       { label: "Respond to a Dispute", href: "/odr/respond" },
+      { label: "Update Case Details", href: "/odr/update" },
       { label: "Ad Hoc Appointment", href: "/odr/ad-hoc" },
       { label: "Portal Login", href: "/odr/portal" },
     ]),
@@ -466,7 +467,7 @@ export const HAND_SEEDS: Record<string, Seed> = {
     faq("", [
       { question: "How do I file a dispute?", answer: "Use the File a Dispute form to submit your claim, dispute type, and respondent details. You'll receive a case reference number once it's reviewed." },
       { question: "I've been named in a case — what do I do?", answer: "Use the Respond to a Dispute page with your case reference number to confirm your participation and access the case file." },
-      { question: "How much will my case cost?", answer: "Use the Rules & Fees Calculator for an indicative administrative fee before you file." },
+      { question: "How much will my case cost?", answer: "Use the Rules & Fees Calculator before you file. It shows the filing fee, the neutral's fee, the administrative fee and tax for each mechanism, and what is due at each stage." },
       { question: "What if I just need an arbitrator appointed for a process I'm already running?", answer: "That's the Ad Hoc Platform — an appointment-only service, without the full filing process." },
       { question: "Who do I contact if I have a technical problem?", answer: "Reach our Secretariat through the Contact Us page and describe the issue; we'll follow up directly." },
     ]),
@@ -486,7 +487,7 @@ export const HAND_SEEDS: Record<string, Seed> = {
       "",
       [
         { title: "Statutory basis", body: "Arbitration proceedings are governed by the Arbitration and Conciliation Act, 1996; mediation and conciliation by the Mediation Act, 2023 and Part III of the 1996 Act respectively." },
-        { title: "Enforceability", body: "Arbitral awards are enforceable as a decree of a civil court. Settlement agreements from mediation and conciliation carry equivalent enforceable status once executed." },
+        { title: "Enforceability", body: "Arbitral awards are enforceable as a decree of a civil court. A settlement reached in mediation or conciliation is recorded in writing. It has effect under whichever of the following provisions is in force and applicable on the date of settlement: Sections 30, 36, 73 and 74 of the Arbitration and Conciliation Act, 1996, and Section 27 of the Mediation Act, 2023." },
         { title: "Confidentiality", body: "Case documents and hearing content are confidential to the parties and the appointed neutral, disclosed only where the parties agree or the law requires it." },
         { title: "Data handling", body: "Personal and case data submitted through the ODR Platform is used only for administering your case, consistent with applicable data protection law." },
       ],
@@ -628,10 +629,11 @@ export const HAND_SEEDS: Record<string, Seed> = {
     header("Terms & Conditions", "The terms governing use of this website and Adjudix's dispute resolution services. Effective from the institute's founding; version 1.0.", "Legal"),
     text("Acceptance of terms", ["By using the ODR Platform or engaging Adjudix as an administering institution, you agree to these terms and to the Adjudix Code of ADR Procedure, 2026."]),
     text("Scope of services", [
-      "Adjudix administers arbitration, mediation, conciliation, emergency arbitration, hybrid (Med-Arb) and corporate ADR, and access to Lok Adalat, online and offline; supports the implementation of orders and awards; drafts contracts and dispute resolution clauses; and operates a Training Institute and membership programme, as described throughout this site.",
+      "Adjudix administers arbitration, mediation, conciliation, emergency arbitration, hybrid (Arb-Med-Arb and Med-Arb) and corporate ADR, and the Adjudix Lok Adalat, online and offline; supports the implementation of orders and awards; drafts contracts and dispute resolution clauses; and operates a Training Institute and membership programme, as described throughout this site.",
     ]),
-    text("Fees", ["Administrative fees are indicative until a case is filed, at which point a final fee is confirmed in writing before proceedings begin."]),
+    text("Fees", ["Fees are payable under the [Schedule of Fees](/dispute-resolution/fees) in force when a matter is filed. It sets out the fees and payment stages for each mechanism, what is not included, the rules on settlement, withdrawal and refunds, and the valuation of matters that cannot be calculated in money."]),
     text("Limitation of liability", ["Adjudix administers proceedings but does not guarantee any particular outcome. Awards and settlement agreements are the product of the appointed neutral's independent judgment or the parties' own agreement."]),
+    text("Disputes with the Institute", ["Any dispute between the Institute and a party, a neutral, a member or any other person arising out of the Institute's services shall be decided by a sole arbitrator under the Arbitration and Conciliation Act, 1996. The parties shall try to agree on the arbitrator within 30 days of a written request. If they do not agree, the arbitrator shall be appointed under Section 11 of the Act. The Institute shall not administer the arbitration or appoint the arbitrator. The seat and venue shall be Indore, Madhya Pradesh, and the courts at Indore shall have exclusive jurisdiction, subject to the Act."]),
     text(
       "Grievance Redressal",
       [
@@ -659,7 +661,7 @@ export const HAND_SEEDS: Record<string, Seed> = {
       { title: "Handbook for Panel Neutrals", description: "How arbitrators, mediators, and Neutral Tribunals on our panel apply the Code in practice.", href: "/dispute-resolution/rules/neutrals-handbook" },
       { title: "Model Clauses", description: "Ready-to-insert clause language — Hybrid Arb-Med-Arb, our most recommended, and every other mechanism.", href: "/dispute-resolution/model-clauses" },
       { title: "Sample Agreements", description: "Pre-drafted agreements in Word format, with the Arb-Med-Arb clause built in.", href: "/dispute-resolution/sample-agreements" },
-      { title: "Rules & Fees Calculator", description: "An indicative estimate of the administrative fee for your case.", href: "/dispute-resolution/fees" },
+      { title: "Rules & Fees Calculator", description: "The Schedule of Fees for every mechanism, with payment stages and a calculator for each.", href: "/dispute-resolution/fees" },
     ], { columns: "2" }),
     cta("Questions about a specific rule?", { label: "Contact Us", href: "/apply/enquiry" }, { label: "About Adjudix", href: "/about" }),
   ],
@@ -704,7 +706,7 @@ export const HAND_SEEDS: Record<string, Seed> = {
 export const ORIGINAL_NOTES: Record<string, string> = {
   "/": "The home page, with its intro, finder and cards. Its menus and pop-up are in Site settings.",
   "/contact": "The contact page. Its mailboxes are in Site settings, its form in Forms › Send us a query.",
-  "/dispute-resolution/fees": "The fee tables and calculator. Every rate is in Collections › Fee schedule.",
+  "/dispute-resolution/fees": "The fee tables and calculator. Every rate is in Collections › Schedule of Fees.",
   "/panel": "The Professional Panel by category; names are kept confidential. The categories are in lib/members.ts.",
   "/dispute-resolution/sample-agreements": "The sample agreements, each a Word file built by scripts/sample-agreements/build.py.",
   "/membership/directory": "Members by tier. People are in Collections › Members & panel.",
@@ -715,4 +717,5 @@ export const ORIGINAL_NOTES: Record<string, string> = {
   "/knowledge/blog": "The list of articles. They are in Collections › Articles.",
   "/odr/file": "The filing page. Its form is in Forms › New dispute filing.",
   "/odr/respond": "The response page. Its form is in Forms › Response to a dispute.",
+  "/odr/update": "Recalculates the fee when a case changes. Its form is in Forms › Change in case details; the rates are in Collections › Schedule of Fees.",
 };

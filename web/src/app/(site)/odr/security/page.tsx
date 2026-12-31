@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/layout/page-header";
 import { CtaBand } from "@/components/layout/cta-band";
 import { applyHref } from "@/lib/apply-forms";
 import { pageMetadata } from "@/lib/seo";
+import { SETTLEMENT_EFFECT } from "@/lib/settlement";
 
 const metadata = pageMetadata({
   title: "Security & Enforceability",
@@ -18,7 +19,7 @@ const POINTS = [
   },
   {
     title: "Enforceability",
-    body: "Arbitral awards are enforceable as a decree of a civil court. Settlement agreements from mediation and conciliation carry equivalent enforceable status once executed.",
+    body: `Arbitral awards are enforceable as a decree of a civil court. A settlement reached in mediation or conciliation is recorded in writing. ${SETTLEMENT_EFFECT}`,
   },
   {
     title: "Confidentiality",

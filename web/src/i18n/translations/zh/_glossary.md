@@ -72,3 +72,13 @@ Register: formal, written legal Chinese (书面语). Full-width punctuation (，
 | Commercial Courts Act, 2015 | Commercial Courts Act（《商事法院法》） |
 | Code of Civil Procedure | Code of Civil Procedure（《民事诉讼法典》） |
 | Legal Services Authorities Act | Legal Services Authorities Act（《法律服务机构法》） |
+
+## Added December 2026
+
+| English | Translation |
+|---|---|
+| Neutral Tribunal | 中立庭 |
+| award on agreed terms | 和解裁决 |
+| Schedule of Fees | 收费表 |
+| case valuation | 案件估值 |
+| sitting (Lok Adalat) | 会议 |

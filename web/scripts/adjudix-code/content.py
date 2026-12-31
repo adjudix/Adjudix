@@ -76,7 +76,7 @@ PRINCIPLES = {
         ("Innovation with Integrity", "The Institute embraces new means of resolving disputes — online proceedings, emergency arbitration, the hybrid model of Mediation-Arbitration, and the Adjudix Lok Adalat — because they serve the parties better. Every innovation shall be introduced with safeguards at least equal to those of the procedures it supplements, and the consent of the parties shall be obtained wherever the law or fairness requires it."),
         ("Technology and Data Stewardship", "Electronic records and personal data shall be collected only for the purposes of the proceeding, kept secure, accessed only by those entitled, retained only as long as necessary, and handled in accordance with the law on data protection. No party shall be disadvantaged by the medium in which a proceeding is conducted."),
         ("Finality and Implementation", "A dispute is resolved only when its outcome is implemented. The Institute shall render awards and record settlements in a form capable of enforcement, and shall, where the parties so request, support the implementation of awards, orders, and settlements in India and throughout the world."),
-        ("Accessibility", "The Institute shall make its services accessible to parties of every size and means, including through online proceedings, the small cause schedule of fees, and reasonable accommodation for parties and witnesses with disabilities or language needs."),
+        ("Accessibility", "The Institute shall make its services accessible to parties of every size and means, including through online proceedings, a graduated Schedule of Fees, and reasonable accommodation for parties and witnesses with disabilities or language needs."),
         ("Accountability", "The Institute is answerable for the conduct of proceedings under its administration. It shall maintain an independent mechanism for the redress of grievances arising from any breach of this Code or these Principles, and shall act on its findings."),
     ],
 }
@@ -672,16 +672,17 @@ PARTS = [
                             2026: [
                                 "The award shall be in writing and signed by the members of the tribunal, or by a majority with the reason for any omitted signature stated. It shall state the reasons on which it is based, unless the parties have agreed otherwise or the award is on agreed terms.",
                                 "The award shall state its date and the seat of arbitration, and shall determine interest and costs in accordance with Sections 31(7) and 31A of the Act.",
-                                "Before signing, the tribunal shall submit the draft award to the Secretariat for scrutiny. The Secretariat may require modifications as to the form of the award and, without affecting the tribunal's liberty of decision, may draw its attention to points of substance. The Secretariat shall complete its scrutiny within ten days so that no statutory time limit is put at risk. A signed copy of the award shall be delivered to each party.",
+                                "Before signing, the tribunal shall submit the draft award to the Secretariat for scrutiny. The Secretariat may require modifications as to the form of the award and, without affecting the tribunal's liberty of decision, may draw its attention to points of substance. The Secretariat shall complete its scrutiny within ten days so that no statutory time limit is put at risk. A signed copy of the award shall be delivered to each party. An award on agreed terms shall be issued only after all fees due have been deposited.",
                             ],
                         },
                     },
                     {
                         "title": "Termination of Arbitral Proceedings",
-                        "body": [
-                            "The proceedings terminate with the final award, or by order of the tribunal where the claimant withdraws its claim (unless the respondent objects and the tribunal recognises a legitimate interest in a final settlement), where the parties agree to terminate them, or where the tribunal finds that their continuation has become unnecessary or impossible.",
-                            "Where the parties fail to pay the deposits required under the Schedule of Fees, the tribunal may suspend or terminate the proceedings in respect of the claim or counter-claim concerned.",
-                        ],
+                        "body": {
+                            2018: ["The proceedings terminate with the final award, or by order of the tribunal where the claimant withdraws its claim (unless the respondent objects and the tribunal recognises a legitimate interest in a final settlement), where the parties agree to terminate them, or where the tribunal finds that their continuation has become unnecessary or impossible.", "Where the parties fail to pay the deposits required under the Schedule of Fees, the tribunal may suspend or terminate the proceedings in respect of the claim or counter-claim concerned."],
+                            2021: ["The proceedings terminate with the final award, or by order of the tribunal where the claimant withdraws its claim (unless the respondent objects and the tribunal recognises a legitimate interest in a final settlement), where the parties agree to terminate them, or where the tribunal finds that their continuation has become unnecessary or impossible.", "Where the parties fail to pay the deposits required under the Schedule of Fees, the tribunal may suspend or terminate the proceedings in respect of the claim or counter-claim concerned."],
+                            2026: ["The proceedings terminate with the final award, or by order of the tribunal where the claimant withdraws its claim (unless the respondent objects and the tribunal recognises a legitimate interest in a final settlement), where the parties agree to terminate them, or where the tribunal finds that their continuation has become unnecessary or impossible.", "Where the parties fail to pay the deposits required under the Schedule of Fees, the tribunal may suspend or terminate the proceedings in respect of the claim or counter-claim concerned. An award on agreed terms shall be issued only after all fees due have been deposited."],
+                        },
                     },
                     {
                         "title": "Correction, Interpretation, and Additional Awards",
@@ -715,7 +716,7 @@ PARTS = [
                             2026: [
                                 "Where the parties have agreed to mediate under this Code, mediation commences on the date the Secretariat receives a party's request for mediation. In any other case, it commences when the other party accepts the request. Mediation shall be conducted in accordance with this Code and the Mediation Act, 2023, to the extent applicable.",
                                 "Where the other party does not accept the request within fifteen days, the requesting party may treat the request as rejected. Mediation sessions may be held in person or online.",
-                                "Unless the parties agree to extend it, the mediation shall be completed within one hundred and twenty days of the first appearance before the mediator.",
+                                "The mediation shall be completed within thirty days of the first appearance before the mediator, which the parties may extend in writing by up to thirty days.",
                             ],
                         },
                     },
@@ -837,6 +838,7 @@ PARTS = [
                         "body": [
                             "The Adjudix Lok Adalat is a confidential settlement sitting of one day, which the parties may convene at any stage of a proceeding under this Code. It is inspired by the spirit of the Lok Adalat, but is not a Lok Adalat organised under the Legal Services Authorities Act, 1987.",
                             "The sitting is conducted as a conciliation, and the provisions of this Code on conciliation apply to it, subject to this Chapter.",
+                            "The fee for an Adjudix Lok Adalat sitting is additional to the fee of the main proceeding.",
                         ],
                     },
                     {
@@ -871,8 +873,8 @@ PARTS = [
                         "title": "Initiation of Med-Arb Hybrid Proceedings",
                         "body": [
                             "The Med-Arb Protocol applies where the parties have agreed, before or after a dispute has arisen, to resolve the dispute by mediation followed, if settlement is not reached, by arbitration under this Code.",
-                            "In Med-Arb, the mediator shall not act as arbitrator. Where mediation fails, the Secretariat shall appoint a different neutral from the Panel as arbitrator. Parties who wish the same neutral to mediate and arbitrate shall adopt Arb-Med-Arb under Chapter {chap:arb_med_arb}.",
-                            "On registration, the Secretariat shall appoint a mediator from the Panel, unless the parties, by express mutual written consent, nominate a particular neutral and seek only administration of the procedure by the Institute. The mediation phase shall be thirty days from the appointment of the mediator, unless the parties mutually extend it in writing.",
+                            "In Med-Arb, the mediator and the arbitrator shall always be different persons.",
+                            "On registration, the Secretariat shall appoint a mediator from the Panel, unless the parties, by express mutual written consent, nominate a particular neutral and seek only administration of the procedure by the Institute. The mediation phase shall be thirty days from the appointment of the mediator, which the parties may extend in writing by up to thirty days.",
                             "At any stage before the arbitration phase commences, including before the mediation phase begins, a party may seek urgent interim relief, and the Secretariat shall appoint an Emergency Arbitrator under Chapter {chap:emergency}, other than the mediator, and the request for Med-Arb shall be deemed to be a request for reference to arbitration under Section 21 of the Act for that purpose. If the Emergency Arbitrator is of the opinion that an emergency exists, he shall give the parties an opportunity of hearing and may pass an interim order under Section 17 of the Act. The mediation phase shall stand paused during these proceedings and shall then begin or continue under this Chapter, and {ref:ea_continue} shall apply. For the purposes of {ref:ea_orders}(4), the period of ninety days shall run from the end of the mediation phase.",
                         ],
                     },
@@ -884,18 +886,16 @@ PARTS = [
                         ],
                     },
                     {
+                        "key": "separate_neutral",
                         "title": "Separate Neutral",
                         "body": [
-                            "The mediator shall not act as arbitrator, or as representative, counsel or witness of any party, in the arbitration phase or in any other proceeding relating to the dispute.",
-                            "Subject to {ref:ea_continue}, the Secretariat shall appoint the arbitrator from the Panel under {ref:appointment}, and no person who acted as mediator shall be so appointed.",
-                            "Where an agreement provides for Med-Arb under the Code but is silent on whether the mediator may arbitrate, the arbitrator shall be a different neutral.",
-                            "Where an agreement provides that the same neutral shall mediate and then arbitrate, the proceedings shall be conducted as Arb-Med-Arb under Chapter {chap:arb_med_arb}.",
+                            "In Med-Arb, the mediator shall not act as arbitrator in the same dispute. If the mediation does not result in a settlement, the Institute shall appoint a different person as arbitrator. This section applies even if the agreement is silent or provides otherwise, unless the parties agree in writing to proceed as Arb-Med-Arb.",
                         ],
                     },
                     {
                         "title": "Protection of Information Disclosed in Mediation Phase",
                         "body": [
-                            "In Separate-Neutral Med-Arb, no information disclosed in the mediation phase, and in particular no information given in a private session, shall be placed before the arbitrator or relied upon in the arbitration phase, save with the consent of the party that disclosed it.",
+                            "In Med-Arb, no information disclosed in the mediation phase, and in particular no information given in a private session, shall be placed before the arbitrator or relied upon in the arbitration phase, save with the consent of the party that disclosed it.",
                         ],
                     },
                     {
@@ -914,7 +914,7 @@ PARTS = [
                     {
                         "title": "Application and Commencement",
                         "body": [
-                            "This Chapter applies where the parties agree to Arb-Med-Arb, or agree that the same neutral shall mediate and arbitrate their dispute, under the Code.",
+                            "This Chapter applies where the parties agree in writing to Arb-Med-Arb under the Code.",
                             "Arb-Med-Arb commences as arbitration on receipt by the Secretariat of a Request for Arbitration under Chapter {chap:commencement}, and the proceedings shall remain arbitral proceedings under the Act throughout.",
                         ],
                     },
@@ -933,7 +933,7 @@ PARTS = [
                         "title": "Mediation Stage",
                         "body": [
                             "Upon its constitution, and before the statement of claim is filed, the Neutral Tribunal shall stay the arbitral proceedings and conduct mediation under Section 30(1) of the Act.",
-                            "The mediation stage shall be thirty days from the first mediation session, unless the parties mutually extend it in writing.",
+                            "The mediation stage shall be thirty days from the first mediation session, which the parties may extend in writing by up to thirty days.",
                             "The Neutral Tribunal may hold private sessions only with the prior consent of all parties.",
                             "Where the Neutral Tribunal, on the application of a party or on its own motion, is of the opinion that an emergency exists requiring urgent interim relief, it may defer the mediation stage, give the parties an opportunity of hearing on interim relief, and pass an interim order under Section 17 of the Act. The mediation stage shall then proceed under this Chapter, and its period shall run from the date of the interim order or of the decision declining relief.",
                             "Before the Neutral Tribunal is constituted, urgent interim relief may be sought under Chapter {chap:emergency}.",
@@ -1120,12 +1120,12 @@ PARTS = [
                         ],
                     },
                     {
-                        "title": "Transitional Provision for Hybrid Agreements",
+                        "title": "Transitional Provisions",
                         "inserted": True,
                         "eds": NEW,
                         "body": [
-                            "The amendments to Part {part:hybrid} apply to proceedings commenced on or after the date on which the Institute publishes them.",
-                            "An agreement made before that date which provides for Same-Neutral Med-Arb, or for Med-Arb without specifying the neutral, shall be conducted as Arb-Med-Arb under Chapter {chap:arb_med_arb}, unless all parties agree otherwise in writing.",
+                            "Each amendment to this Code applies to proceedings commenced on or after the date on which the Institute publishes it.",
+                            "{ref:separate_neutral} applies to every agreement for Med-Arb, whenever made, including one which is silent on the neutral or provides for the same neutral, unless the parties agree in writing to proceed as Arb-Med-Arb under Chapter {chap:arb_med_arb}.",
                         ],
                     },
                 ],
