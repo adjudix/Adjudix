@@ -33,7 +33,7 @@ const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"
 // are left as plain text.
 function withSectionLinks(text: string, valid: Set<string>): ReactNode[] {
   const out: ReactNode[] = [];
-  const pattern = /Section (\d+[A-Z]?)(?![\w(])(?! of )/g;
+  const pattern = /Section (\d+[A-Z]?)(?![\w(])(?! of )(?! and Order )/g;
   let last = 0;
   for (const match of text.matchAll(pattern)) {
     if (!valid.has(match[1])) continue;

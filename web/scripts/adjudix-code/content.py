@@ -1050,24 +1050,178 @@ PARTS = [
             },
             {
                 "title": "Costs & Fees",
+                "eds": [2018, 2021],
                 "sections": [
                     {
                         "title": "Fees of the Institute and of Neutrals",
-                        # 2026: a counter-claim is charged as an independent claim (client, Oct 2026).
                         "body": {
                             2018: ["The filing fee, administrative fee, and the fees of arbitrators and other neutrals shall be as set out in the Schedule of Fees in force on the date of commencement of the proceeding.", "The tribunal and administrative fees shall be fixed on the basis of the claim or counter-claim, whichever is higher. For disputes that cannot be quantified, the Secretariat shall fix the fee having regard to the facts of the case.", "No neutral shall accept any fee or payment from a party other than through, or as directed by, the Secretariat."],
                             2021: ["The filing fee, administrative fee, and the fees of arbitrators and other neutrals shall be as set out in the Schedule of Fees in force on the date of commencement of the proceeding.", "The tribunal and administrative fees shall be fixed on the basis of the claim or counter-claim, whichever is higher. For disputes that cannot be quantified, the Secretariat shall fix the fee having regard to the facts of the case.", "No neutral shall accept any fee or payment from a party other than through, or as directed by, the Secretariat."],
-                            2026: ["The filing fee, administrative fee, and the fees of arbitrators and other neutrals shall be as set out in the Schedule of Fees in force on the date of commencement of the proceeding.", "The tribunal and administrative fees shall be fixed on the basis of the claim. A counter-claim shall attract fees on the same pattern, as if it were an independent claim. For disputes that cannot be quantified, the Secretariat shall fix the fee having regard to the facts of the case.", "No neutral shall accept any fee or payment from a party other than through, or as directed by, the Secretariat."],
                         },
                     },
                     {
                         "title": "Deposits and Allocation of Costs",
-                        # 2026: claimant covers a defaulting respondent's deposit; neutral picks the costs principle (client, Oct 2026).
                         "body": {
                             2018: ["The parties shall deposit the fees in the instalments set out in the Schedule of Fees, in equal shares unless the Schedule provides otherwise. Where a party fails to pay its share, the other party may pay it.", "The costs of the arbitration comprise the fees of the Institute and of the tribunal, the fees and expenses of any expert appointed by the tribunal, and the reasonable legal and other costs incurred by the parties.", "The tribunal shall, in its award, determine the costs of the arbitration and which party shall bear them, in accordance with Section 31A of the Act, having regard to the conduct of the parties, including the extent to which each has conducted the arbitration in an expeditious and cost-effective manner, the outcome, and any offer of settlement.", "Where all claims are withdrawn or the proceeding ends before a final award, the Secretariat shall fix the fees payable to the Institute and the neutral, and any refund due."],
                             2021: ["The parties shall deposit the fees in the instalments set out in the Schedule of Fees, in equal shares unless the Schedule provides otherwise. Where a party fails to pay its share, the other party may pay it.", "The costs of the arbitration comprise the fees of the Institute and of the tribunal, the fees and expenses of any expert appointed by the tribunal, and the reasonable legal and other costs incurred by the parties.", "The tribunal shall, in its award, determine the costs of the arbitration and which party shall bear them, in accordance with Section 31A of the Act, having regard to the conduct of the parties, including the extent to which each has conducted the arbitration in an expeditious and cost-effective manner, the outcome, and any offer of settlement.", "Where all claims are withdrawn or the proceeding ends before a final award, the Secretariat shall fix the fees payable to the Institute and the neutral, and any refund due."],
-                            2026: ["The parties shall deposit the fees in the instalments set out in the Schedule of Fees, in equal shares unless the Schedule provides otherwise. Where the respondent fails to deposit its share, the claimant shall deposit it in order to continue the proceedings, subject to the final outcome of the matter.", "The costs of the arbitration comprise the fees of the Institute and of the tribunal, the fees and expenses of any expert appointed by the tribunal, and the reasonable legal and other costs incurred by the parties.", "The neutral shall, in the award, determine the costs and which party shall bear them, in accordance with Section 31A of the Act, and may apply (a) the loser-pays principle, (b) the principle of equal or proportional payment, or (c) the claimant-pays principle, as the neutral deems fit in the nature of the case, having regard to the conduct of the parties, including the extent to which each has conducted the proceeding in an expeditious and cost-effective manner, the outcome, and any offer of settlement.", "Where all claims are withdrawn or the proceeding ends before a final award, the Secretariat shall fix the fees payable to the Institute and the neutral, and any refund due."],
                         },
+                    },
+                ],
+            },
+            # The client's Chapter on fees (Final Update Instructions, 27 Dec 2026,
+            # Annexure B, F1 to F21), confirmed 31 Dec 2026. Its wording is the
+            # client's. It takes Sections 62 to 62J and 63 to 63I, so that no later
+            # section is renumbered; 63A also keeps two rules of the old Section 63.
+            {
+                "title": "Fees, Costs and Payments",
+                "eds": NEW,
+                "sections": [
+                    {
+                        "title": "Schedule of Fees",
+                        "body": [
+                            "Fees are payable under the Schedule of Fees in force on the date of filing. The Schedule includes the slabs, the points table for matters that cannot be calculated in money, and the payment stages published on the Institute's website.",
+                        ],
+                    },
+                    {
+                        "title": "Schedule and calculator",
+                        "inserted": True,
+                        "body": [
+                            "The online calculator applies the Schedule. This Chapter, the Schedule and the calculator shall be read together. If a result of the calculator differs from the Schedule, the Schedule prevails and the difference is corrected.",
+                        ],
+                    },
+                    {
+                        "title": "Arbitration",
+                        "inserted": True,
+                        "body": [
+                            "The arbitration fee is the arbitrator's fee, for each arbitrator, and the administrative fee. It is payable in four instalments of 25%: on filing, before evidence, before final arguments and before the final award.",
+                        ],
+                    },
+                    {
+                        "title": "Arb-Med-Arb",
+                        "inserted": True,
+                        "body": [
+                            "The fee is 120% of the arbitration fee: 40% on filing; 20% before the mediation stage; and either 60% before an award on agreed terms, or 30% before final arguments and 30% before the final award. If the mediation stage cannot begin, the fee is 100%, payable as 40%, 20%, 20% and 20%.",
+                        ],
+                    },
+                    {
+                        "title": "Med-Arb",
+                        "inserted": True,
+                        "body": [
+                            "The mediation fee and the arbitration fee are charged separately, because the mediator and the arbitrator are different persons.",
+                        ],
+                    },
+                    {
+                        "title": "Mediation and conciliation",
+                        "inserted": True,
+                        "body": [
+                            "The fee is 40% of the arbitration fee for one neutral, up to the maximum in the Schedule. Half is payable on filing and half before the first joint sitting. It does not depend on the outcome.",
+                        ],
+                    },
+                    {
+                        "title": "Emergency arbitration",
+                        "inserted": True,
+                        "body": [
+                            "The fee is the regular arbitration fee plus 15%, payable on filing. In a later arbitration of the same claim, the regular part is adjusted and the addition is not.",
+                        ],
+                    },
+                    {
+                        "title": "Adjudix Lok Adalat",
+                        "inserted": True,
+                        "body": [
+                            "The fee for the sitting is fixed by the Schedule and is additional to all other fees. If the dispute is settled at the sitting, the full fee of the main proceeding also remains payable.",
+                        ],
+                    },
+                    {
+                        "title": "Arbitration converted to Arb-Med-Arb",
+                        "inserted": True,
+                        "body": [
+                            "Where parties to an arbitration agree to mediate within it, a further 20% of the arbitration fee is payable before the mediation begins.",
+                        ],
+                    },
+                    {
+                        "title": "Matters that cannot be calculated in money",
+                        "inserted": True,
+                        "body": [
+                            "The fee is charged on the case valuation produced from the points in the Schedule. If the details later increase, the additional fee is payable before the next stage.",
+                        ],
+                    },
+                    {
+                        "title": "Increase in claim",
+                        "inserted": True,
+                        "body": [
+                            "The additional fee is payable before an increased claim or counter-claim is considered.",
+                        ],
+                    },
+                    {
+                        "title": "Initial payment",
+                        "body": [
+                            "The party who initiates the proceedings deposits all fees and charges. A counter-claimant deposits the fee on the counter-claim. This does not decide who finally bears the cost.",
+                        ],
+                    },
+                    {
+                        "title": "Final cost",
+                        "inserted": True,
+                        "body": [
+                            "The tribunal shall decide in the award who bears the cost and in what share, under Section 31A of the Arbitration and Conciliation Act, 1996. In a settlement, the parties decide it.",
+                            "The costs of the arbitration comprise the fees of the Institute and of the tribunal, the fees and expenses of any expert appointed by the tribunal, and the reasonable legal and other costs incurred by the parties.",
+                            "In deciding who bears the cost, the tribunal may have regard to the conduct of the parties, including the extent to which each has conducted the proceeding in an expeditious and cost-effective manner, the outcome, and any offer of settlement.",
+                        ],
+                    },
+                    {
+                        "title": "Additional expenses",
+                        "inserted": True,
+                        "body": [
+                            "Sitting charges, travel, stay, daily allowance and venue charges are payable in addition to the fee, as stated in the Schedule.",
+                        ],
+                    },
+                    {
+                        "title": "Experts, commissions and inspections",
+                        "inserted": True,
+                        "body": [
+                            "Their cost is separate and is borne by the party calling the expert, or as the tribunal directs, under Sections 26 and 31A of the Arbitration and Conciliation Act, 1996, read by analogy with Section 35 and Order XXVI of the Code of Civil Procedure, 1908. This does not make the Code of Civil Procedure otherwise applicable.",
+                        ],
+                    },
+                    {
+                        "title": "Stamp duty",
+                        "inserted": True,
+                        "body": [
+                            "Stamp duty and registration charges are borne as the award or settlement states. If it is silent, the parties decide between themselves.",
+                        ],
+                    },
+                    {
+                        "title": "Refund",
+                        "inserted": True,
+                        "body": [
+                            "The fee for a stage that has begun is not refundable. A fee paid in advance for a stage that has not begun is refunded, with any tax collected on it in accordance with law. The filing fee is not refundable after registration.",
+                        ],
+                    },
+                    {
+                        "title": "Unpaid fees",
+                        "inserted": True,
+                        "body": [
+                            "A stage begins only after its fee has been deposited. No award on agreed terms is issued until all fees due have been deposited.",
+                        ],
+                    },
+                    {
+                        "title": "Payment to neutrals",
+                        "inserted": True,
+                        "body": [
+                            "All fees are paid to the Institute's designated account. A neutral shall not discuss, demand or receive a fee from a party. The Institute pays the neutral, from the amounts deposited, for the stages completed.",
+                        ],
+                    },
+                    {
+                        "title": "Drafting and implementation",
+                        "inserted": True,
+                        "body": [
+                            "Drafting of clauses and implementation of awards are separate services with separate fees. They do not affect the appointment or the decisions of a neutral.",
+                        ],
+                    },
+                    {
+                        "title": "Disputes with the Institute",
+                        "inserted": True,
+                        "body": [
+                            "Any dispute between the Institute and a party, a neutral, a member or any other person arising out of its services is decided under the clause on the Terms page: a sole arbitrator chosen by agreement within 30 days, or otherwise appointed under Section 11 of the Arbitration and Conciliation Act, 1996, with seat and venue at Indore. The Institute does not administer the arbitration or appoint the arbitrator.",
+                        ],
                     },
                 ],
             },
