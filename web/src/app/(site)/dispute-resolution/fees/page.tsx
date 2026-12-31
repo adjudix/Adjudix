@@ -183,7 +183,7 @@ function tabsFor(s: FeeSchedule): FeeTab[] {
         <Panel title="Arb-Med-Arb" schedule={s} mechanism="arb-med-arb">
           <P>
             The arbitration begins, pauses for mediation, and resumes only if the mediation does not succeed. The same Neutral Tribunal
-            conducts both stages. The total fee is {s.arbMedArbPercent}% of the arbitration fee.
+            conducts every stage, unless both parties agree in writing to change it. The total fee is {s.arbMedArbPercent}% of the arbitration fee.
           </P>
           <Block title="Payment stages">
             <Table

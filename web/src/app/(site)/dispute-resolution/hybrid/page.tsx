@@ -18,7 +18,7 @@ const PROCEDURES = [
   {
     name: "Hybrid Arb-Med-Arb",
     badge: "Most recommended",
-    neutral: "The same Neutral Tribunal mediates and, if needed, arbitrates.",
+    neutral: "The same Neutral Tribunal mediates and, if needed, arbitrates, unless both parties agree in writing to change it.",
     steps: [
       "Arbitration is commenced and a Neutral Tribunal is appointed from our panel.",
       "The arbitration is stayed while the Neutral Tribunal mediates for 30 days, which the parties may extend in writing by up to 30 more.",
@@ -111,7 +111,7 @@ function HybridPage() {
         },
         {
           question: "What is the difference between Arb-Med-Arb and Med-Arb?",
-          answer: "In Arb-Med-Arb, the same Neutral Tribunal mediates and then, if needed, arbitrates — and the proceedings are an arbitration from the start, so a settlement becomes an arbitral award on agreed terms. In Med-Arb, the mediator never arbitrates: if mediation fails, the Institute appoints a different neutral as arbitrator.",
+          answer: "In Arb-Med-Arb, the same Neutral Tribunal mediates and then, if needed, arbitrates, unless both parties agree in writing to change it — and the proceedings are an arbitration from the start, so a settlement becomes an arbitral award on agreed terms. In Med-Arb, the mediator never arbitrates: if mediation fails, the Institute appoints a different neutral as arbitrator.",
         },
         {
           question: "Which do you recommend?",

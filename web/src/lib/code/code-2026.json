@@ -860,7 +860,8 @@
         "Where the parties, by express mutual written consent, nominate a particular neutral and seek only administration of the procedure by the Institute, the Secretariat shall confirm that neutral, subject to sub-section (4).",
         "Before appointment, each neutral shall make the disclosures required under Section 12 of the Act.",
         "A Neutral Tribunal of three shall mediate jointly or, with the consent of the parties, through one of its members.",
-        "Where an emergency arbitrator has been appointed under Chapter VII, Section 34A shall apply, and sub-section (2) shall operate only if the Institute directs a change or Section 34A(2) applies."
+        "Where an emergency arbitrator has been appointed under Chapter VII, Section 34A shall apply, and sub-section (2) shall operate only if the Institute directs a change or Section 34A(2) applies.",
+        "The same Neutral Tribunal shall conduct every stage of the proceedings, unless all parties agree in writing to change it, in which case the Secretariat shall appoint another Neutral Tribunal under this Section."
        ],
        "since": 2026
       },
@@ -888,7 +889,7 @@
        "no": "55E",
        "title": "Resumption of Arbitration",
        "body": [
-        "If the dispute, or any part of it, is not settled within the mediation stage, or a party gives written notice ending mediation, the stay shall lift and the same Neutral Tribunal shall continue as the arbitral tribunal on the unsettled issues.",
+        "If the dispute, or any part of it, is not settled within the mediation stage, or a party gives written notice ending mediation, the stay shall lift and the same Neutral Tribunal shall continue as the arbitral tribunal on the unsettled issues, subject to Section 55B(7).",
         "Before the arbitration resumes, the Neutral Tribunal shall disclose to all parties the substance of any material information received in a private session, and shall not rely on any information not so disclosed.",
         "The arbitration shall then proceed under Part III, and the award shall be made under Chapter VIII."
        ],
@@ -1090,7 +1091,7 @@
        "no": "63",
        "title": "Initial payment",
        "body": [
-        "The party who initiates the proceedings deposits all fees and charges. A counter-claimant deposits the fee on the counter-claim. This does not decide who finally bears the cost."
+        "The claimant first pays all fees and charges. Where the respondent makes a counter-claim, the respondent pays the fees on the counter-claim. This does not decide who finally bears the cost."
        ],
        "since": 2026
       },
@@ -1099,6 +1100,7 @@
        "title": "Final cost",
        "body": [
         "The tribunal shall decide in the award who bears the cost and in what share, under Section 31A of the Arbitration and Conciliation Act, 1996. In a settlement, the parties decide it.",
+        "At the end of the proceedings, the neutral may direct, giving reasons, that the loser pays, the parties pay equally, the winner pays, the claimant pays, or the parties pay in a stated ratio. A party directed to bear a share pays that amount to the party who deposited it.",
         "The costs of the arbitration comprise the fees of the Institute and of the tribunal, the fees and expenses of any expert appointed by the tribunal, and the reasonable legal and other costs incurred by the parties.",
         "In deciding who bears the cost, the tribunal may have regard to the conduct of the parties, including the extent to which each has conducted the proceeding in an expeditious and cost-effective manner, the outcome, and any offer of settlement."
        ],

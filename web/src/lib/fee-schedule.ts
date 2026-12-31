@@ -63,9 +63,7 @@ export interface FeeSchedule {
   sittingCharge: number;
   /** Fees in US dollars and pounds sterling: the same figures in both. */
   international: {
-    /** Rupees taken as one dollar, and as one pound, to find the slab. */
-    rupeesPerUnit: number;
-    /** Against the Indian fee for the same matter (client, 7 Dec 2026). */
+    /** Against the Indian fee for the same figure: 10 on ₹100 is 12.5 on $100 (client, 31 Dec 2026). */
     multiplier: number;
   };
   points: PointsTable;
@@ -121,7 +119,7 @@ export const DEFAULT_FEE_SCHEDULE: FeeSchedule = {
     mediation: [50, 50],
   },
   sittingCharge: 2_000,
-  international: { rupeesPerUnit: 88, multiplier: 1.25 },
+  international: { multiplier: 1.25 },
   points: {
     start: 12,
     nature: [
@@ -399,15 +397,16 @@ export const CURRENCIES: { id: Currency; symbol: string; locale: string }[] = [
   { id: "GBP", symbol: "£", locale: "en-GB" },
 ];
 
-/** A rupee charge in another currency, at the international multiple. */
+/** A rupee charge in another currency: the same figure at the international multiple, with no exchange rate. */
 export function chargeIn(currency: Currency, rupeeAmount: number, s: FeeSchedule = DEFAULT_FEE_SCHEDULE) {
-  return currency === "INR" ? rupeeAmount : (rupeeAmount * s.international.multiplier) / s.international.rupeesPerUnit;
+  return currency === "INR" ? rupeeAmount : rupeeAmount * s.international.multiplier;
 }
 
 /**
  * What a mechanism costs, with the amount in dispute and the fee both in
- * `currency`. Dollars and pounds share one rate, so the same claim figure has
- * the same fee figure in either (client, 31 Dec 2026).
+ * `currency`. The slabs apply to the figure itself, whatever the currency, and no
+ * exchange rate is used: the fee on $100 or £100 is that on ₹100, times the
+ * international multiple (client, 31 Dec 2026).
  */
 export function quoteIn(
   currency: Currency,
@@ -417,7 +416,7 @@ export function quoteIn(
   s: FeeSchedule = DEFAULT_FEE_SCHEDULE,
 ): FeeQuote {
   if (currency === "INR") return quoteFees(mechanism, amount, options, s);
-  const quote = quoteFees(mechanism, amount * s.international.rupeesPerUnit, options, s);
+  const quote = quoteFees(mechanism, amount, options, s);
   const convert = (value: number) => chargeIn(currency, value, s);
   const lines = (list: Line[]) => list.map((line) => ({ ...line, amount: convert(line.amount) }));
   return {

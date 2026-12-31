@@ -98,8 +98,8 @@ export function assess(v: Inputs, mechanism: Mechanism, schedule: FeeSchedule) {
     },
     schedule.points,
   );
-  // Points are worth rupees; the other figures are typed in the chosen currency.
-  const pointsValue = currency === "INR" ? byPoints.valuation : byPoints.valuation / schedule.international.rupeesPerUnit;
+  // The same figure in every currency, like the slabs (see quoteIn).
+  const pointsValue = byPoints.valuation;
   // A salary, rent or price attached to the dispute replaces the points; a
   // money claim in the same matter counts if it is higher.
   const attached = v.figure === "monthly" ? Number(v.monthly) * 12 + Number(v.arrears) : v.figure === "property" ? Number(v.market) : 0;

@@ -267,8 +267,7 @@ export const COLLECTIONS: CollectionDef[] = [
         label: "Fees in US dollars and pounds sterling",
         type: "object",
         fields: [
-          { key: "rupeesPerUnit", label: "Rupees taken as one dollar or one pound (₹)", type: "number", step: 0.01, half: true, help: "One rate for both, so the fee is the same figure in either." },
-          { key: "multiplier", label: "Times the Indian fee", type: "number", step: 0.01, half: true, help: "1.25 means 25% more. Not shown to visitors." },
+          { key: "multiplier", label: "Times the Indian fee", type: "number", step: 0.01, half: true, help: "1.25 means that 10 on ₹100 is 12.5 on $100 or £100. No exchange rate is used. Not shown to visitors." },
         ],
       },
       {

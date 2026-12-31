@@ -17,10 +17,9 @@ describe("FaqAccordion", () => {
   });
 
   it("hides answers until a question is expanded", () => {
-    // Base UI unmounts a closed panel's content by default (keepMounted=false),
-    // rather than hiding it in place, so the assertion is absence, not visibility.
+    // Hidden, but in the page: the translation strings are collected from it.
     render(<FaqAccordion items={items} />);
-    expect(screen.queryByText("An arbitration and ADR institute.")).not.toBeInTheDocument();
+    expect(screen.getByText("An arbitration and ADR institute.")).not.toBeVisible();
   });
 
   it("reveals the answer when its question is clicked", async () => {

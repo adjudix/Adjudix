@@ -23,7 +23,8 @@ export function FaqAccordion({ items, allowMultipleOpen = false }: FaqAccordionP
         {items.map((item) => (
           <AccordionItem key={item.question}>
             <AccordionTrigger>{item.question}</AccordionTrigger>
-            <AccordionContent>{item.answer}</AccordionContent>
+            {/* Closed answers stay in the page, so the translation strings are collected from it. */}
+            <AccordionContent keepMounted>{item.answer}</AccordionContent>
           </AccordionItem>
         ))}
       </Accordion>

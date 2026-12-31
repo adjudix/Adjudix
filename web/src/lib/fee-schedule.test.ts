@@ -167,11 +167,11 @@ describe("fees in dollars and pounds", () => {
     }
   });
 
-  it("are the Indian fee for the same matter, times the multiple", () => {
-    const { rupeesPerUnit, multiplier } = S.international;
-    const inr = quoteFees("arb-med-arb", 50_000 * rupeesPerUnit);
+  it("are the Indian fee for the same figure, times the multiple", () => {
+    for (const amount of [100, 300_000, 1_000_000, 50_000_000]) {
+      expect(quoteIn("USD", "arb-med-arb", amount).total).toBeCloseTo(quoteFees("arb-med-arb", amount).total * 1.25, 4);
+    }
     const usd = quoteIn("USD", "arb-med-arb", 50_000);
-    expect(usd.total * rupeesPerUnit).toBeCloseTo(inr.total * multiplier, 4);
     expect(usd.lines.reduce((sum, l) => sum + l.amount, usd.tax)).toBeCloseTo(usd.total, 6);
     expect(add(usd, 0, 1)).toBeCloseTo(usd.total, 6);
     expect(add(usd, 0, 2)).toBeCloseTo(usd.total, 6);
@@ -180,7 +180,7 @@ describe("fees in dollars and pounds", () => {
 
   it("do not jump when the claim grows by one", () => {
     for (const slab of [...S.arbitratorSlabs, ...S.adminSlabs, ...S.filingSlabs, ...S.lokAdalatSlabs]) {
-      const edge = Math.floor(slab.from / S.international.rupeesPerUnit);
+      const edge = slab.from;
       for (const { id } of MECHANISMS) {
         for (const options of OPTIONS) {
           expect(quoteIn("USD", id, edge + 1, options).total - quoteIn("USD", id, edge, options).total).toBeLessThanOrEqual(1);
